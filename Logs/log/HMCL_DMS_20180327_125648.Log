@@ -1,0 +1,5 @@
+
+[Log Startup at 12:56:48]
+(Ver:-10.0.14358.1000)2018-03-27 12:56:48.734 (Error) HMCL_DMS  :: ROUTE  GETLOGIN :: Get()  - Invalid length for a Base-64 char array or string.
+(Ver:-10.0.14358.1000)2018-03-27 12:57:27.188 (Error) HMCL_DMS  :: ROUTE  GETLOGIN :: Get()  - Invalid length for a Base-64 char array or string.
+(Ver:-10.0.14358.1000)2018-03-27 13:11:45.652 (Error) HMCL_DMS  :: ROUTE  GETLOGIN :: Get()  - Invalid length for a Base-64 char array or string.

@@ -1,0 +1,4 @@
+
+[Log Startup at 17:18:58]
+(Ver:-10.0.14358.1000)2018-06-15 17:18:58.490 (Error) HMCL_DMS  ::  ROUTE UPLDWTHI  :: UploadWithInvce()  - Data at the root level is invalid. Line 1, position 1.
+(Ver:-10.0.14358.1000)2018-06-15 17:19:40.477 (Error) HMCL_DMS  ::  ROUTE UPLDWTHI  :: UploadWithInvce()  - Cannot read from a closed TextReader.

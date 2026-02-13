@@ -1,0 +1,8 @@
+
+[Log Startup at 17:22:23]
+(Ver:-10.0.26013.1000)2024-06-12 17:22:23.950 (Info) SatoAppsInitialize  ::  Main - Initializing Application.......on 
+[Log Shutdown at 17:22:23]
+
+
+[Log Startup at 17:22:23]
+(Ver:-10.0.26013.1000)2024-06-12 17:22:23.952 (Data) WebApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null::Register   - AppInitialize

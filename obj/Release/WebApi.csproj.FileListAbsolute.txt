@@ -1,0 +1,366 @@
+E:\Sanchit Share\WebApi\WebApi\bin\WebApi.dll.config
+E:\Sanchit Share\WebApi\WebApi\bin\WebApi.dll
+E:\Sanchit Share\WebApi\WebApi\bin\WebApi.pdb
+E:\Sanchit Share\WebApi\WebApi\bin\Antlr3.Runtime.dll
+E:\Sanchit Share\WebApi\WebApi\bin\Microsoft.Web.Infrastructure.dll
+E:\Sanchit Share\WebApi\WebApi\bin\Newtonsoft.Json.dll
+E:\Sanchit Share\WebApi\WebApi\bin\System.Net.Http.Formatting.dll
+E:\Sanchit Share\WebApi\WebApi\bin\System.Web.Helpers.dll
+E:\Sanchit Share\WebApi\WebApi\bin\System.Web.Http.dll
+E:\Sanchit Share\WebApi\WebApi\bin\System.Web.Http.WebHost.dll
+E:\Sanchit Share\WebApi\WebApi\bin\System.Web.Mvc.dll
+E:\Sanchit Share\WebApi\WebApi\bin\System.Web.Optimization.dll
+E:\Sanchit Share\WebApi\WebApi\bin\System.Web.Razor.dll
+E:\Sanchit Share\WebApi\WebApi\bin\System.Web.WebPages.Deployment.dll
+E:\Sanchit Share\WebApi\WebApi\bin\System.Web.WebPages.dll
+E:\Sanchit Share\WebApi\WebApi\bin\System.Web.WebPages.Razor.dll
+E:\Sanchit Share\WebApi\WebApi\bin\WebGrease.dll
+E:\Sanchit Share\WebApi\WebApi\bin\Newtonsoft.Json.xml
+E:\Sanchit Share\WebApi\WebApi\bin\System.Net.Http.Formatting.xml
+E:\Sanchit Share\WebApi\WebApi\bin\System.Web.Helpers.xml
+E:\Sanchit Share\WebApi\WebApi\bin\System.Web.Http.xml
+E:\Sanchit Share\WebApi\WebApi\bin\System.Web.Http.WebHost.xml
+E:\Sanchit Share\WebApi\WebApi\bin\System.Web.Mvc.xml
+E:\Sanchit Share\WebApi\WebApi\bin\System.Web.Optimization.xml
+E:\Sanchit Share\WebApi\WebApi\bin\System.Web.Razor.xml
+E:\Sanchit Share\WebApi\WebApi\bin\System.Web.WebPages.xml
+E:\Sanchit Share\WebApi\WebApi\bin\System.Web.WebPages.Deployment.xml
+E:\Sanchit Share\WebApi\WebApi\bin\System.Web.WebPages.Razor.xml
+E:\Sanchit Share\WebApi\WebApi\bin\Antlr3.Runtime.pdb
+E:\Sanchit Share\WebApi\WebApi\obj\Release\WebApi.csprojResolveAssemblyReference.cache
+E:\Sanchit Share\WebApi\WebApi\obj\Release\WebApi.dll
+E:\Sanchit Share\WebApi\WebApi\obj\Release\WebApi.pdb
+E:\Sanchit Share\WebApi\WebApi\bin\EntityFramework.dll
+E:\Sanchit Share\WebApi\WebApi\bin\EntityFramework.SqlServer.dll
+E:\Sanchit Share\WebApi\WebApi\bin\EntityFramework.xml
+E:\Sanchit Share\WebApi\WebApi\bin\EntityFramework.SqlServer.xml
+D:\WebApi\WebApi\bin\WebApi.dll.config
+D:\WebApi\WebApi\bin\WebApi.dll
+D:\WebApi\WebApi\bin\WebApi.pdb
+D:\WebApi\WebApi\bin\Antlr3.Runtime.dll
+D:\WebApi\WebApi\bin\EntityFramework.dll
+D:\WebApi\WebApi\bin\EntityFramework.SqlServer.dll
+D:\WebApi\WebApi\bin\Microsoft.Web.Infrastructure.dll
+D:\WebApi\WebApi\bin\Newtonsoft.Json.dll
+D:\WebApi\WebApi\bin\System.Net.Http.Formatting.dll
+D:\WebApi\WebApi\bin\System.Web.Helpers.dll
+D:\WebApi\WebApi\bin\System.Web.Http.dll
+D:\WebApi\WebApi\bin\System.Web.Http.WebHost.dll
+D:\WebApi\WebApi\bin\System.Web.Mvc.dll
+D:\WebApi\WebApi\bin\System.Web.Optimization.dll
+D:\WebApi\WebApi\bin\System.Web.Razor.dll
+D:\WebApi\WebApi\bin\System.Web.WebPages.Deployment.dll
+D:\WebApi\WebApi\bin\System.Web.WebPages.dll
+D:\WebApi\WebApi\bin\System.Web.WebPages.Razor.dll
+D:\WebApi\WebApi\bin\WebGrease.dll
+D:\WebApi\WebApi\bin\EntityFramework.xml
+D:\WebApi\WebApi\bin\EntityFramework.SqlServer.xml
+D:\WebApi\WebApi\bin\Newtonsoft.Json.xml
+D:\WebApi\WebApi\bin\System.Net.Http.Formatting.xml
+D:\WebApi\WebApi\bin\System.Web.Helpers.xml
+D:\WebApi\WebApi\bin\System.Web.Http.xml
+D:\WebApi\WebApi\bin\System.Web.Http.WebHost.xml
+D:\WebApi\WebApi\bin\System.Web.Mvc.xml
+D:\WebApi\WebApi\bin\System.Web.Optimization.xml
+D:\WebApi\WebApi\bin\System.Web.Razor.xml
+D:\WebApi\WebApi\bin\System.Web.WebPages.xml
+D:\WebApi\WebApi\bin\System.Web.WebPages.Deployment.xml
+D:\WebApi\WebApi\bin\System.Web.WebPages.Razor.xml
+D:\WebApi\WebApi\bin\Antlr3.Runtime.pdb
+D:\WebApi\WebApi\obj\Release\WebApi.csprojResolveAssemblyReference.cache
+D:\WebApi\WebApi\obj\Release\WebApi.dll
+D:\WebApi\WebApi\obj\Release\WebApi.pdb
+E:\SAMPLE\WebApi\WebApi\bin\WebApi.dll.config
+E:\SAMPLE\WebApi\WebApi\bin\WebApi.dll
+E:\SAMPLE\WebApi\WebApi\bin\WebApi.pdb
+E:\SAMPLE\WebApi\WebApi\bin\Antlr3.Runtime.dll
+E:\SAMPLE\WebApi\WebApi\bin\EntityFramework.dll
+E:\SAMPLE\WebApi\WebApi\bin\EntityFramework.SqlServer.dll
+E:\SAMPLE\WebApi\WebApi\bin\Microsoft.Web.Infrastructure.dll
+E:\SAMPLE\WebApi\WebApi\bin\Newtonsoft.Json.dll
+E:\SAMPLE\WebApi\WebApi\bin\System.Net.Http.Formatting.dll
+E:\SAMPLE\WebApi\WebApi\bin\System.Web.Helpers.dll
+E:\SAMPLE\WebApi\WebApi\bin\System.Web.Http.dll
+E:\SAMPLE\WebApi\WebApi\bin\System.Web.Http.WebHost.dll
+E:\SAMPLE\WebApi\WebApi\bin\System.Web.Mvc.dll
+E:\SAMPLE\WebApi\WebApi\bin\System.Web.Optimization.dll
+E:\SAMPLE\WebApi\WebApi\bin\System.Web.Razor.dll
+E:\SAMPLE\WebApi\WebApi\bin\System.Web.WebPages.Deployment.dll
+E:\SAMPLE\WebApi\WebApi\bin\System.Web.WebPages.dll
+E:\SAMPLE\WebApi\WebApi\bin\System.Web.WebPages.Razor.dll
+E:\SAMPLE\WebApi\WebApi\bin\WebGrease.dll
+E:\SAMPLE\WebApi\WebApi\bin\EntityFramework.xml
+E:\SAMPLE\WebApi\WebApi\bin\EntityFramework.SqlServer.xml
+E:\SAMPLE\WebApi\WebApi\bin\Newtonsoft.Json.xml
+E:\SAMPLE\WebApi\WebApi\bin\System.Net.Http.Formatting.xml
+E:\SAMPLE\WebApi\WebApi\bin\System.Web.Http.xml
+E:\SAMPLE\WebApi\WebApi\bin\System.Web.Http.WebHost.xml
+E:\SAMPLE\WebApi\WebApi\bin\System.Web.Helpers.xml
+E:\SAMPLE\WebApi\WebApi\bin\System.Web.Mvc.xml
+E:\SAMPLE\WebApi\WebApi\bin\System.Web.Optimization.xml
+E:\SAMPLE\WebApi\WebApi\bin\System.Web.Razor.xml
+E:\SAMPLE\WebApi\WebApi\bin\System.Web.WebPages.xml
+E:\SAMPLE\WebApi\WebApi\bin\System.Web.WebPages.Deployment.xml
+E:\SAMPLE\WebApi\WebApi\bin\System.Web.WebPages.Razor.xml
+E:\SAMPLE\WebApi\WebApi\bin\Antlr3.Runtime.pdb
+E:\SAMPLE\WebApi\WebApi\obj\Release\WebApi.csprojResolveAssemblyReference.cache
+E:\SAMPLE\WebApi\WebApi\obj\Release\WebApi.dll
+E:\SAMPLE\WebApi\WebApi\obj\Release\WebApi.pdb
+E:\DMS_LIVE_CODE\WEB_API\WebApi\WebApi\bin\WebApi.dll.config
+E:\DMS_LIVE_CODE\WEB_API\WebApi\WebApi\bin\WebApi.dll
+E:\DMS_LIVE_CODE\WEB_API\WebApi\WebApi\bin\WebApi.pdb
+E:\DMS_LIVE_CODE\WEB_API\WebApi\WebApi\bin\Antlr3.Runtime.dll
+E:\DMS_LIVE_CODE\WEB_API\WebApi\WebApi\bin\EntityFramework.dll
+E:\DMS_LIVE_CODE\WEB_API\WebApi\WebApi\bin\EntityFramework.SqlServer.dll
+E:\DMS_LIVE_CODE\WEB_API\WebApi\WebApi\bin\Microsoft.Web.Infrastructure.dll
+E:\DMS_LIVE_CODE\WEB_API\WebApi\WebApi\bin\Newtonsoft.Json.dll
+E:\DMS_LIVE_CODE\WEB_API\WebApi\WebApi\bin\System.Net.Http.Formatting.dll
+E:\DMS_LIVE_CODE\WEB_API\WebApi\WebApi\bin\System.Web.Helpers.dll
+E:\DMS_LIVE_CODE\WEB_API\WebApi\WebApi\bin\System.Web.Http.dll
+E:\DMS_LIVE_CODE\WEB_API\WebApi\WebApi\bin\System.Web.Http.WebHost.dll
+E:\DMS_LIVE_CODE\WEB_API\WebApi\WebApi\bin\System.Web.Mvc.dll
+E:\DMS_LIVE_CODE\WEB_API\WebApi\WebApi\bin\System.Web.Optimization.dll
+E:\DMS_LIVE_CODE\WEB_API\WebApi\WebApi\bin\System.Web.Razor.dll
+E:\DMS_LIVE_CODE\WEB_API\WebApi\WebApi\bin\System.Web.WebPages.Deployment.dll
+E:\DMS_LIVE_CODE\WEB_API\WebApi\WebApi\bin\System.Web.WebPages.dll
+E:\DMS_LIVE_CODE\WEB_API\WebApi\WebApi\bin\System.Web.WebPages.Razor.dll
+E:\DMS_LIVE_CODE\WEB_API\WebApi\WebApi\bin\WebGrease.dll
+E:\DMS_LIVE_CODE\WEB_API\WebApi\WebApi\bin\EntityFramework.xml
+E:\DMS_LIVE_CODE\WEB_API\WebApi\WebApi\bin\EntityFramework.SqlServer.xml
+E:\DMS_LIVE_CODE\WEB_API\WebApi\WebApi\bin\Newtonsoft.Json.xml
+E:\DMS_LIVE_CODE\WEB_API\WebApi\WebApi\bin\System.Net.Http.Formatting.xml
+E:\DMS_LIVE_CODE\WEB_API\WebApi\WebApi\bin\System.Web.Http.xml
+E:\DMS_LIVE_CODE\WEB_API\WebApi\WebApi\bin\System.Web.Http.WebHost.xml
+E:\DMS_LIVE_CODE\WEB_API\WebApi\WebApi\bin\System.Web.Helpers.xml
+E:\DMS_LIVE_CODE\WEB_API\WebApi\WebApi\bin\System.Web.Mvc.xml
+E:\DMS_LIVE_CODE\WEB_API\WebApi\WebApi\bin\System.Web.Optimization.xml
+E:\DMS_LIVE_CODE\WEB_API\WebApi\WebApi\bin\System.Web.Razor.xml
+E:\DMS_LIVE_CODE\WEB_API\WebApi\WebApi\bin\System.Web.WebPages.xml
+E:\DMS_LIVE_CODE\WEB_API\WebApi\WebApi\bin\System.Web.WebPages.Deployment.xml
+E:\DMS_LIVE_CODE\WEB_API\WebApi\WebApi\bin\System.Web.WebPages.Razor.xml
+E:\DMS_LIVE_CODE\WEB_API\WebApi\WebApi\bin\Antlr3.Runtime.pdb
+E:\DMS_LIVE_CODE\WEB_API\WebApi\WebApi\obj\Release\WebApi.csprojResolveAssemblyReference.cache
+E:\DMS_LIVE_CODE\WEB_API\WebApi\WebApi\obj\Release\WebApi.dll
+E:\DMS_LIVE_CODE\WEB_API\WebApi\WebApi\obj\Release\WebApi.pdb
+E:\SAMPLE\HHT_WITH_TOKENTESTING\WEB_API\WebApi\WebApi\bin\WebApi.dll.config
+E:\SAMPLE\HHT_WITH_TOKENTESTING\WEB_API\WebApi\WebApi\bin\WebApi.dll
+E:\SAMPLE\HHT_WITH_TOKENTESTING\WEB_API\WebApi\WebApi\bin\WebApi.pdb
+E:\SAMPLE\HHT_WITH_TOKENTESTING\WEB_API\WebApi\WebApi\bin\Antlr3.Runtime.dll
+E:\SAMPLE\HHT_WITH_TOKENTESTING\WEB_API\WebApi\WebApi\bin\EntityFramework.dll
+E:\SAMPLE\HHT_WITH_TOKENTESTING\WEB_API\WebApi\WebApi\bin\EntityFramework.SqlServer.dll
+E:\SAMPLE\HHT_WITH_TOKENTESTING\WEB_API\WebApi\WebApi\bin\Microsoft.Web.Infrastructure.dll
+E:\SAMPLE\HHT_WITH_TOKENTESTING\WEB_API\WebApi\WebApi\bin\Newtonsoft.Json.dll
+E:\SAMPLE\HHT_WITH_TOKENTESTING\WEB_API\WebApi\WebApi\bin\System.Net.Http.Formatting.dll
+E:\SAMPLE\HHT_WITH_TOKENTESTING\WEB_API\WebApi\WebApi\bin\System.Web.Helpers.dll
+E:\SAMPLE\HHT_WITH_TOKENTESTING\WEB_API\WebApi\WebApi\bin\System.Web.Http.dll
+E:\SAMPLE\HHT_WITH_TOKENTESTING\WEB_API\WebApi\WebApi\bin\System.Web.Http.WebHost.dll
+E:\SAMPLE\HHT_WITH_TOKENTESTING\WEB_API\WebApi\WebApi\bin\System.Web.Mvc.dll
+E:\SAMPLE\HHT_WITH_TOKENTESTING\WEB_API\WebApi\WebApi\bin\System.Web.Optimization.dll
+E:\SAMPLE\HHT_WITH_TOKENTESTING\WEB_API\WebApi\WebApi\bin\System.Web.Razor.dll
+E:\SAMPLE\HHT_WITH_TOKENTESTING\WEB_API\WebApi\WebApi\bin\System.Web.WebPages.Deployment.dll
+E:\SAMPLE\HHT_WITH_TOKENTESTING\WEB_API\WebApi\WebApi\bin\System.Web.WebPages.dll
+E:\SAMPLE\HHT_WITH_TOKENTESTING\WEB_API\WebApi\WebApi\bin\System.Web.WebPages.Razor.dll
+E:\SAMPLE\HHT_WITH_TOKENTESTING\WEB_API\WebApi\WebApi\bin\WebGrease.dll
+E:\SAMPLE\HHT_WITH_TOKENTESTING\WEB_API\WebApi\WebApi\bin\EntityFramework.xml
+E:\SAMPLE\HHT_WITH_TOKENTESTING\WEB_API\WebApi\WebApi\bin\EntityFramework.SqlServer.xml
+E:\SAMPLE\HHT_WITH_TOKENTESTING\WEB_API\WebApi\WebApi\bin\Newtonsoft.Json.xml
+E:\SAMPLE\HHT_WITH_TOKENTESTING\WEB_API\WebApi\WebApi\bin\System.Net.Http.Formatting.xml
+E:\SAMPLE\HHT_WITH_TOKENTESTING\WEB_API\WebApi\WebApi\bin\System.Web.Http.xml
+E:\SAMPLE\HHT_WITH_TOKENTESTING\WEB_API\WebApi\WebApi\bin\System.Web.Http.WebHost.xml
+E:\SAMPLE\HHT_WITH_TOKENTESTING\WEB_API\WebApi\WebApi\bin\System.Web.Helpers.xml
+E:\SAMPLE\HHT_WITH_TOKENTESTING\WEB_API\WebApi\WebApi\bin\System.Web.Mvc.xml
+E:\SAMPLE\HHT_WITH_TOKENTESTING\WEB_API\WebApi\WebApi\bin\System.Web.Optimization.xml
+E:\SAMPLE\HHT_WITH_TOKENTESTING\WEB_API\WebApi\WebApi\bin\System.Web.Razor.xml
+E:\SAMPLE\HHT_WITH_TOKENTESTING\WEB_API\WebApi\WebApi\bin\System.Web.WebPages.xml
+E:\SAMPLE\HHT_WITH_TOKENTESTING\WEB_API\WebApi\WebApi\bin\System.Web.WebPages.Deployment.xml
+E:\SAMPLE\HHT_WITH_TOKENTESTING\WEB_API\WebApi\WebApi\bin\System.Web.WebPages.Razor.xml
+E:\SAMPLE\HHT_WITH_TOKENTESTING\WEB_API\WebApi\WebApi\bin\Antlr3.Runtime.pdb
+E:\SAMPLE\HHT_WITH_TOKENTESTING\WEB_API\WebApi\WebApi\obj\Release\WebApi.csprojResolveAssemblyReference.cache
+E:\SAMPLE\HHT_WITH_TOKENTESTING\WEB_API\WebApi\WebApi\obj\Release\WebApi.dll
+E:\SAMPLE\HHT_WITH_TOKENTESTING\WEB_API\WebApi\WebApi\obj\Release\WebApi.pdb
+E:\SAMPLE\HHT_WITH_TOKENTESTING\WEB_API\WebApi\WebApi\bin\BcilLib.dll
+D:\NITILPROJECT\TESTLOGINURLFORDMSTESTING\WEB_API\WebApi\WebApi\bin\WebApi.dll.config
+D:\NITILPROJECT\TESTLOGINURLFORDMSTESTING\WEB_API\WebApi\WebApi\bin\WebApi.dll
+D:\NITILPROJECT\TESTLOGINURLFORDMSTESTING\WEB_API\WebApi\WebApi\bin\WebApi.pdb
+D:\NITILPROJECT\TESTLOGINURLFORDMSTESTING\WEB_API\WebApi\WebApi\bin\Antlr3.Runtime.dll
+D:\NITILPROJECT\TESTLOGINURLFORDMSTESTING\WEB_API\WebApi\WebApi\bin\BcilLib.dll
+D:\NITILPROJECT\TESTLOGINURLFORDMSTESTING\WEB_API\WebApi\WebApi\bin\EntityFramework.dll
+D:\NITILPROJECT\TESTLOGINURLFORDMSTESTING\WEB_API\WebApi\WebApi\bin\EntityFramework.SqlServer.dll
+D:\NITILPROJECT\TESTLOGINURLFORDMSTESTING\WEB_API\WebApi\WebApi\bin\Microsoft.Web.Infrastructure.dll
+D:\NITILPROJECT\TESTLOGINURLFORDMSTESTING\WEB_API\WebApi\WebApi\bin\Newtonsoft.Json.dll
+D:\NITILPROJECT\TESTLOGINURLFORDMSTESTING\WEB_API\WebApi\WebApi\bin\System.Net.Http.Formatting.dll
+D:\NITILPROJECT\TESTLOGINURLFORDMSTESTING\WEB_API\WebApi\WebApi\bin\System.Web.Helpers.dll
+D:\NITILPROJECT\TESTLOGINURLFORDMSTESTING\WEB_API\WebApi\WebApi\bin\System.Web.Http.dll
+D:\NITILPROJECT\TESTLOGINURLFORDMSTESTING\WEB_API\WebApi\WebApi\bin\System.Web.Http.WebHost.dll
+D:\NITILPROJECT\TESTLOGINURLFORDMSTESTING\WEB_API\WebApi\WebApi\bin\System.Web.Mvc.dll
+D:\NITILPROJECT\TESTLOGINURLFORDMSTESTING\WEB_API\WebApi\WebApi\bin\System.Web.Optimization.dll
+D:\NITILPROJECT\TESTLOGINURLFORDMSTESTING\WEB_API\WebApi\WebApi\bin\System.Web.Razor.dll
+D:\NITILPROJECT\TESTLOGINURLFORDMSTESTING\WEB_API\WebApi\WebApi\bin\System.Web.WebPages.Deployment.dll
+D:\NITILPROJECT\TESTLOGINURLFORDMSTESTING\WEB_API\WebApi\WebApi\bin\System.Web.WebPages.dll
+D:\NITILPROJECT\TESTLOGINURLFORDMSTESTING\WEB_API\WebApi\WebApi\bin\System.Web.WebPages.Razor.dll
+D:\NITILPROJECT\TESTLOGINURLFORDMSTESTING\WEB_API\WebApi\WebApi\bin\WebGrease.dll
+D:\NITILPROJECT\TESTLOGINURLFORDMSTESTING\WEB_API\WebApi\WebApi\bin\EntityFramework.xml
+D:\NITILPROJECT\TESTLOGINURLFORDMSTESTING\WEB_API\WebApi\WebApi\bin\EntityFramework.SqlServer.xml
+D:\NITILPROJECT\TESTLOGINURLFORDMSTESTING\WEB_API\WebApi\WebApi\bin\Newtonsoft.Json.xml
+D:\NITILPROJECT\TESTLOGINURLFORDMSTESTING\WEB_API\WebApi\WebApi\bin\System.Net.Http.Formatting.xml
+D:\NITILPROJECT\TESTLOGINURLFORDMSTESTING\WEB_API\WebApi\WebApi\bin\System.Web.Http.xml
+D:\NITILPROJECT\TESTLOGINURLFORDMSTESTING\WEB_API\WebApi\WebApi\bin\System.Web.Http.WebHost.xml
+D:\NITILPROJECT\TESTLOGINURLFORDMSTESTING\WEB_API\WebApi\WebApi\bin\System.Web.Helpers.xml
+D:\NITILPROJECT\TESTLOGINURLFORDMSTESTING\WEB_API\WebApi\WebApi\bin\System.Web.Mvc.xml
+D:\NITILPROJECT\TESTLOGINURLFORDMSTESTING\WEB_API\WebApi\WebApi\bin\System.Web.Optimization.xml
+D:\NITILPROJECT\TESTLOGINURLFORDMSTESTING\WEB_API\WebApi\WebApi\bin\System.Web.Razor.xml
+D:\NITILPROJECT\TESTLOGINURLFORDMSTESTING\WEB_API\WebApi\WebApi\bin\System.Web.WebPages.xml
+D:\NITILPROJECT\TESTLOGINURLFORDMSTESTING\WEB_API\WebApi\WebApi\bin\System.Web.WebPages.Deployment.xml
+D:\NITILPROJECT\TESTLOGINURLFORDMSTESTING\WEB_API\WebApi\WebApi\bin\System.Web.WebPages.Razor.xml
+D:\NITILPROJECT\TESTLOGINURLFORDMSTESTING\WEB_API\WebApi\WebApi\bin\Antlr3.Runtime.pdb
+D:\NITILPROJECT\TESTLOGINURLFORDMSTESTING\WEB_API\WebApi\WebApi\obj\Release\WebApi.csprojResolveAssemblyReference.cache
+D:\NITILPROJECT\TESTLOGINURLFORDMSTESTING\WEB_API\WebApi\WebApi\obj\Release\WebApi.dll
+D:\NITILPROJECT\TESTLOGINURLFORDMSTESTING\WEB_API\WebApi\WebApi\obj\Release\WebApi.pdb
+E:\SAMPLE\NEWCRWORK\WEB_API\WebApi\WebApi\bin\WebApi.dll.config
+E:\SAMPLE\NEWCRWORK\WEB_API\WebApi\WebApi\bin\WebApi.dll
+E:\SAMPLE\NEWCRWORK\WEB_API\WebApi\WebApi\bin\WebApi.pdb
+E:\SAMPLE\NEWCRWORK\WEB_API\WebApi\WebApi\bin\Antlr3.Runtime.dll
+E:\SAMPLE\NEWCRWORK\WEB_API\WebApi\WebApi\bin\BcilLib.dll
+E:\SAMPLE\NEWCRWORK\WEB_API\WebApi\WebApi\bin\EntityFramework.dll
+E:\SAMPLE\NEWCRWORK\WEB_API\WebApi\WebApi\bin\EntityFramework.SqlServer.dll
+E:\SAMPLE\NEWCRWORK\WEB_API\WebApi\WebApi\bin\Microsoft.Web.Infrastructure.dll
+E:\SAMPLE\NEWCRWORK\WEB_API\WebApi\WebApi\bin\Newtonsoft.Json.dll
+E:\SAMPLE\NEWCRWORK\WEB_API\WebApi\WebApi\bin\System.Net.Http.Formatting.dll
+E:\SAMPLE\NEWCRWORK\WEB_API\WebApi\WebApi\bin\System.Web.Helpers.dll
+E:\SAMPLE\NEWCRWORK\WEB_API\WebApi\WebApi\bin\System.Web.Http.dll
+E:\SAMPLE\NEWCRWORK\WEB_API\WebApi\WebApi\bin\System.Web.Http.WebHost.dll
+E:\SAMPLE\NEWCRWORK\WEB_API\WebApi\WebApi\bin\System.Web.Mvc.dll
+E:\SAMPLE\NEWCRWORK\WEB_API\WebApi\WebApi\bin\System.Web.Optimization.dll
+E:\SAMPLE\NEWCRWORK\WEB_API\WebApi\WebApi\bin\System.Web.Razor.dll
+E:\SAMPLE\NEWCRWORK\WEB_API\WebApi\WebApi\bin\System.Web.WebPages.Deployment.dll
+E:\SAMPLE\NEWCRWORK\WEB_API\WebApi\WebApi\bin\System.Web.WebPages.dll
+E:\SAMPLE\NEWCRWORK\WEB_API\WebApi\WebApi\bin\System.Web.WebPages.Razor.dll
+E:\SAMPLE\NEWCRWORK\WEB_API\WebApi\WebApi\bin\WebGrease.dll
+E:\SAMPLE\NEWCRWORK\WEB_API\WebApi\WebApi\bin\EntityFramework.xml
+E:\SAMPLE\NEWCRWORK\WEB_API\WebApi\WebApi\bin\EntityFramework.SqlServer.xml
+E:\SAMPLE\NEWCRWORK\WEB_API\WebApi\WebApi\bin\Newtonsoft.Json.xml
+E:\SAMPLE\NEWCRWORK\WEB_API\WebApi\WebApi\bin\System.Net.Http.Formatting.xml
+E:\SAMPLE\NEWCRWORK\WEB_API\WebApi\WebApi\bin\System.Web.Http.xml
+E:\SAMPLE\NEWCRWORK\WEB_API\WebApi\WebApi\bin\System.Web.Http.WebHost.xml
+E:\SAMPLE\NEWCRWORK\WEB_API\WebApi\WebApi\bin\System.Web.Helpers.xml
+E:\SAMPLE\NEWCRWORK\WEB_API\WebApi\WebApi\bin\System.Web.Mvc.xml
+E:\SAMPLE\NEWCRWORK\WEB_API\WebApi\WebApi\bin\System.Web.Optimization.xml
+E:\SAMPLE\NEWCRWORK\WEB_API\WebApi\WebApi\bin\System.Web.Razor.xml
+E:\SAMPLE\NEWCRWORK\WEB_API\WebApi\WebApi\bin\System.Web.WebPages.xml
+E:\SAMPLE\NEWCRWORK\WEB_API\WebApi\WebApi\bin\System.Web.WebPages.Deployment.xml
+E:\SAMPLE\NEWCRWORK\WEB_API\WebApi\WebApi\bin\System.Web.WebPages.Razor.xml
+E:\SAMPLE\NEWCRWORK\WEB_API\WebApi\WebApi\bin\Antlr3.Runtime.pdb
+E:\SAMPLE\NEWCRWORK\WEB_API\WebApi\WebApi\obj\Release\WebApi.csprojResolveAssemblyReference.cache
+E:\SAMPLE\NEWCRWORK\WEB_API\WebApi\WebApi\obj\Release\WebApi.dll
+E:\SAMPLE\NEWCRWORK\WEB_API\WebApi\WebApi\obj\Release\WebApi.pdb
+E:\DMS_LIVE_CODE\NEWCRWORKEVERYSCANNING_PENDING_FORLIVE\WEB_API\WebApi\WebApi\bin\WebApi.dll.config
+E:\DMS_LIVE_CODE\NEWCRWORKEVERYSCANNING_PENDING_FORLIVE\WEB_API\WebApi\WebApi\bin\WebApi.dll
+E:\DMS_LIVE_CODE\NEWCRWORKEVERYSCANNING_PENDING_FORLIVE\WEB_API\WebApi\WebApi\bin\WebApi.pdb
+E:\DMS_LIVE_CODE\NEWCRWORKEVERYSCANNING_PENDING_FORLIVE\WEB_API\WebApi\WebApi\bin\Antlr3.Runtime.dll
+E:\DMS_LIVE_CODE\NEWCRWORKEVERYSCANNING_PENDING_FORLIVE\WEB_API\WebApi\WebApi\bin\BcilLib.dll
+E:\DMS_LIVE_CODE\NEWCRWORKEVERYSCANNING_PENDING_FORLIVE\WEB_API\WebApi\WebApi\bin\EntityFramework.dll
+E:\DMS_LIVE_CODE\NEWCRWORKEVERYSCANNING_PENDING_FORLIVE\WEB_API\WebApi\WebApi\bin\EntityFramework.SqlServer.dll
+E:\DMS_LIVE_CODE\NEWCRWORKEVERYSCANNING_PENDING_FORLIVE\WEB_API\WebApi\WebApi\bin\Microsoft.Web.Infrastructure.dll
+E:\DMS_LIVE_CODE\NEWCRWORKEVERYSCANNING_PENDING_FORLIVE\WEB_API\WebApi\WebApi\bin\Newtonsoft.Json.dll
+E:\DMS_LIVE_CODE\NEWCRWORKEVERYSCANNING_PENDING_FORLIVE\WEB_API\WebApi\WebApi\bin\System.Net.Http.Formatting.dll
+E:\DMS_LIVE_CODE\NEWCRWORKEVERYSCANNING_PENDING_FORLIVE\WEB_API\WebApi\WebApi\bin\System.Web.Helpers.dll
+E:\DMS_LIVE_CODE\NEWCRWORKEVERYSCANNING_PENDING_FORLIVE\WEB_API\WebApi\WebApi\bin\System.Web.Http.dll
+E:\DMS_LIVE_CODE\NEWCRWORKEVERYSCANNING_PENDING_FORLIVE\WEB_API\WebApi\WebApi\bin\System.Web.Http.WebHost.dll
+E:\DMS_LIVE_CODE\NEWCRWORKEVERYSCANNING_PENDING_FORLIVE\WEB_API\WebApi\WebApi\bin\System.Web.Mvc.dll
+E:\DMS_LIVE_CODE\NEWCRWORKEVERYSCANNING_PENDING_FORLIVE\WEB_API\WebApi\WebApi\bin\System.Web.Optimization.dll
+E:\DMS_LIVE_CODE\NEWCRWORKEVERYSCANNING_PENDING_FORLIVE\WEB_API\WebApi\WebApi\bin\System.Web.Razor.dll
+E:\DMS_LIVE_CODE\NEWCRWORKEVERYSCANNING_PENDING_FORLIVE\WEB_API\WebApi\WebApi\bin\System.Web.WebPages.Deployment.dll
+E:\DMS_LIVE_CODE\NEWCRWORKEVERYSCANNING_PENDING_FORLIVE\WEB_API\WebApi\WebApi\bin\System.Web.WebPages.dll
+E:\DMS_LIVE_CODE\NEWCRWORKEVERYSCANNING_PENDING_FORLIVE\WEB_API\WebApi\WebApi\bin\System.Web.WebPages.Razor.dll
+E:\DMS_LIVE_CODE\NEWCRWORKEVERYSCANNING_PENDING_FORLIVE\WEB_API\WebApi\WebApi\bin\WebGrease.dll
+E:\DMS_LIVE_CODE\NEWCRWORKEVERYSCANNING_PENDING_FORLIVE\WEB_API\WebApi\WebApi\bin\EntityFramework.xml
+E:\DMS_LIVE_CODE\NEWCRWORKEVERYSCANNING_PENDING_FORLIVE\WEB_API\WebApi\WebApi\bin\EntityFramework.SqlServer.xml
+E:\DMS_LIVE_CODE\NEWCRWORKEVERYSCANNING_PENDING_FORLIVE\WEB_API\WebApi\WebApi\bin\Newtonsoft.Json.xml
+E:\DMS_LIVE_CODE\NEWCRWORKEVERYSCANNING_PENDING_FORLIVE\WEB_API\WebApi\WebApi\bin\System.Net.Http.Formatting.xml
+E:\DMS_LIVE_CODE\NEWCRWORKEVERYSCANNING_PENDING_FORLIVE\WEB_API\WebApi\WebApi\bin\System.Web.Http.xml
+E:\DMS_LIVE_CODE\NEWCRWORKEVERYSCANNING_PENDING_FORLIVE\WEB_API\WebApi\WebApi\bin\System.Web.Http.WebHost.xml
+E:\DMS_LIVE_CODE\NEWCRWORKEVERYSCANNING_PENDING_FORLIVE\WEB_API\WebApi\WebApi\bin\System.Web.Helpers.xml
+E:\DMS_LIVE_CODE\NEWCRWORKEVERYSCANNING_PENDING_FORLIVE\WEB_API\WebApi\WebApi\bin\System.Web.Mvc.xml
+E:\DMS_LIVE_CODE\NEWCRWORKEVERYSCANNING_PENDING_FORLIVE\WEB_API\WebApi\WebApi\bin\System.Web.Optimization.xml
+E:\DMS_LIVE_CODE\NEWCRWORKEVERYSCANNING_PENDING_FORLIVE\WEB_API\WebApi\WebApi\bin\System.Web.Razor.xml
+E:\DMS_LIVE_CODE\NEWCRWORKEVERYSCANNING_PENDING_FORLIVE\WEB_API\WebApi\WebApi\bin\System.Web.WebPages.xml
+E:\DMS_LIVE_CODE\NEWCRWORKEVERYSCANNING_PENDING_FORLIVE\WEB_API\WebApi\WebApi\bin\System.Web.WebPages.Deployment.xml
+E:\DMS_LIVE_CODE\NEWCRWORKEVERYSCANNING_PENDING_FORLIVE\WEB_API\WebApi\WebApi\bin\System.Web.WebPages.Razor.xml
+E:\DMS_LIVE_CODE\NEWCRWORKEVERYSCANNING_PENDING_FORLIVE\WEB_API\WebApi\WebApi\bin\Antlr3.Runtime.pdb
+E:\DMS_LIVE_CODE\NEWCRWORKEVERYSCANNING_PENDING_FORLIVE\WEB_API\WebApi\WebApi\obj\Release\WebApi.csprojResolveAssemblyReference.cache
+E:\DMS_LIVE_CODE\NEWCRWORKEVERYSCANNING_PENDING_FORLIVE\WEB_API\WebApi\WebApi\obj\Release\WebApi.dll
+E:\DMS_LIVE_CODE\NEWCRWORKEVERYSCANNING_PENDING_FORLIVE\WEB_API\WebApi\WebApi\obj\Release\WebApi.pdb
+D:\NITILPROJECT\REQUEST_TIMEOUT_ERROR-APK RESOLVE IN LIVE\WEB_API\WebApi\WebApi\bin\WebApi.dll.config
+D:\NITILPROJECT\REQUEST_TIMEOUT_ERROR-APK RESOLVE IN LIVE\WEB_API\WebApi\WebApi\bin\WebApi.dll
+D:\NITILPROJECT\REQUEST_TIMEOUT_ERROR-APK RESOLVE IN LIVE\WEB_API\WebApi\WebApi\bin\WebApi.pdb
+D:\NITILPROJECT\REQUEST_TIMEOUT_ERROR-APK RESOLVE IN LIVE\WEB_API\WebApi\WebApi\bin\Antlr3.Runtime.dll
+D:\NITILPROJECT\REQUEST_TIMEOUT_ERROR-APK RESOLVE IN LIVE\WEB_API\WebApi\WebApi\bin\BcilLib.dll
+D:\NITILPROJECT\REQUEST_TIMEOUT_ERROR-APK RESOLVE IN LIVE\WEB_API\WebApi\WebApi\bin\EntityFramework.dll
+D:\NITILPROJECT\REQUEST_TIMEOUT_ERROR-APK RESOLVE IN LIVE\WEB_API\WebApi\WebApi\bin\EntityFramework.SqlServer.dll
+D:\NITILPROJECT\REQUEST_TIMEOUT_ERROR-APK RESOLVE IN LIVE\WEB_API\WebApi\WebApi\bin\Microsoft.Web.Infrastructure.dll
+D:\NITILPROJECT\REQUEST_TIMEOUT_ERROR-APK RESOLVE IN LIVE\WEB_API\WebApi\WebApi\bin\Newtonsoft.Json.dll
+D:\NITILPROJECT\REQUEST_TIMEOUT_ERROR-APK RESOLVE IN LIVE\WEB_API\WebApi\WebApi\bin\System.Net.Http.Formatting.dll
+D:\NITILPROJECT\REQUEST_TIMEOUT_ERROR-APK RESOLVE IN LIVE\WEB_API\WebApi\WebApi\bin\System.Web.Helpers.dll
+D:\NITILPROJECT\REQUEST_TIMEOUT_ERROR-APK RESOLVE IN LIVE\WEB_API\WebApi\WebApi\bin\System.Web.Http.dll
+D:\NITILPROJECT\REQUEST_TIMEOUT_ERROR-APK RESOLVE IN LIVE\WEB_API\WebApi\WebApi\bin\System.Web.Http.WebHost.dll
+D:\NITILPROJECT\REQUEST_TIMEOUT_ERROR-APK RESOLVE IN LIVE\WEB_API\WebApi\WebApi\bin\System.Web.Mvc.dll
+D:\NITILPROJECT\REQUEST_TIMEOUT_ERROR-APK RESOLVE IN LIVE\WEB_API\WebApi\WebApi\bin\System.Web.Optimization.dll
+D:\NITILPROJECT\REQUEST_TIMEOUT_ERROR-APK RESOLVE IN LIVE\WEB_API\WebApi\WebApi\bin\System.Web.Razor.dll
+D:\NITILPROJECT\REQUEST_TIMEOUT_ERROR-APK RESOLVE IN LIVE\WEB_API\WebApi\WebApi\bin\System.Web.WebPages.Deployment.dll
+D:\NITILPROJECT\REQUEST_TIMEOUT_ERROR-APK RESOLVE IN LIVE\WEB_API\WebApi\WebApi\bin\System.Web.WebPages.dll
+D:\NITILPROJECT\REQUEST_TIMEOUT_ERROR-APK RESOLVE IN LIVE\WEB_API\WebApi\WebApi\bin\System.Web.WebPages.Razor.dll
+D:\NITILPROJECT\REQUEST_TIMEOUT_ERROR-APK RESOLVE IN LIVE\WEB_API\WebApi\WebApi\bin\WebGrease.dll
+D:\NITILPROJECT\REQUEST_TIMEOUT_ERROR-APK RESOLVE IN LIVE\WEB_API\WebApi\WebApi\bin\EntityFramework.xml
+D:\NITILPROJECT\REQUEST_TIMEOUT_ERROR-APK RESOLVE IN LIVE\WEB_API\WebApi\WebApi\bin\EntityFramework.SqlServer.xml
+D:\NITILPROJECT\REQUEST_TIMEOUT_ERROR-APK RESOLVE IN LIVE\WEB_API\WebApi\WebApi\bin\Newtonsoft.Json.xml
+D:\NITILPROJECT\REQUEST_TIMEOUT_ERROR-APK RESOLVE IN LIVE\WEB_API\WebApi\WebApi\bin\System.Net.Http.Formatting.xml
+D:\NITILPROJECT\REQUEST_TIMEOUT_ERROR-APK RESOLVE IN LIVE\WEB_API\WebApi\WebApi\bin\System.Web.Http.xml
+D:\NITILPROJECT\REQUEST_TIMEOUT_ERROR-APK RESOLVE IN LIVE\WEB_API\WebApi\WebApi\bin\System.Web.Http.WebHost.xml
+D:\NITILPROJECT\REQUEST_TIMEOUT_ERROR-APK RESOLVE IN LIVE\WEB_API\WebApi\WebApi\bin\System.Web.Helpers.xml
+D:\NITILPROJECT\REQUEST_TIMEOUT_ERROR-APK RESOLVE IN LIVE\WEB_API\WebApi\WebApi\bin\System.Web.Mvc.xml
+D:\NITILPROJECT\REQUEST_TIMEOUT_ERROR-APK RESOLVE IN LIVE\WEB_API\WebApi\WebApi\bin\System.Web.Optimization.xml
+D:\NITILPROJECT\REQUEST_TIMEOUT_ERROR-APK RESOLVE IN LIVE\WEB_API\WebApi\WebApi\bin\System.Web.Razor.xml
+D:\NITILPROJECT\REQUEST_TIMEOUT_ERROR-APK RESOLVE IN LIVE\WEB_API\WebApi\WebApi\bin\System.Web.WebPages.xml
+D:\NITILPROJECT\REQUEST_TIMEOUT_ERROR-APK RESOLVE IN LIVE\WEB_API\WebApi\WebApi\bin\System.Web.WebPages.Deployment.xml
+D:\NITILPROJECT\REQUEST_TIMEOUT_ERROR-APK RESOLVE IN LIVE\WEB_API\WebApi\WebApi\bin\System.Web.WebPages.Razor.xml
+D:\NITILPROJECT\REQUEST_TIMEOUT_ERROR-APK RESOLVE IN LIVE\WEB_API\WebApi\WebApi\bin\Antlr3.Runtime.pdb
+D:\NITILPROJECT\REQUEST_TIMEOUT_ERROR-APK RESOLVE IN LIVE\WEB_API\WebApi\WebApi\obj\Release\WebApi.csprojResolveAssemblyReference.cache
+D:\NITILPROJECT\REQUEST_TIMEOUT_ERROR-APK RESOLVE IN LIVE\WEB_API\WebApi\WebApi\obj\Release\WebApi.dll
+D:\NITILPROJECT\REQUEST_TIMEOUT_ERROR-APK RESOLVE IN LIVE\WEB_API\WebApi\WebApi\obj\Release\WebApi.pdb
+E:\SAMPLE\NEWCRWORK2ndPhase\WEB_API\WebApi\WebApi\bin\WebApi.dll.config
+E:\SAMPLE\NEWCRWORK2ndPhase\WEB_API\WebApi\WebApi\bin\WebApi.dll
+E:\SAMPLE\NEWCRWORK2ndPhase\WEB_API\WebApi\WebApi\bin\WebApi.pdb
+E:\SAMPLE\NEWCRWORK2ndPhase\WEB_API\WebApi\WebApi\bin\Antlr3.Runtime.dll
+E:\SAMPLE\NEWCRWORK2ndPhase\WEB_API\WebApi\WebApi\bin\BcilLib.dll
+E:\SAMPLE\NEWCRWORK2ndPhase\WEB_API\WebApi\WebApi\bin\EntityFramework.dll
+E:\SAMPLE\NEWCRWORK2ndPhase\WEB_API\WebApi\WebApi\bin\EntityFramework.SqlServer.dll
+E:\SAMPLE\NEWCRWORK2ndPhase\WEB_API\WebApi\WebApi\bin\Microsoft.Web.Infrastructure.dll
+E:\SAMPLE\NEWCRWORK2ndPhase\WEB_API\WebApi\WebApi\bin\Newtonsoft.Json.dll
+E:\SAMPLE\NEWCRWORK2ndPhase\WEB_API\WebApi\WebApi\bin\System.Net.Http.Formatting.dll
+E:\SAMPLE\NEWCRWORK2ndPhase\WEB_API\WebApi\WebApi\bin\System.Web.Helpers.dll
+E:\SAMPLE\NEWCRWORK2ndPhase\WEB_API\WebApi\WebApi\bin\System.Web.Http.dll
+E:\SAMPLE\NEWCRWORK2ndPhase\WEB_API\WebApi\WebApi\bin\System.Web.Http.WebHost.dll
+E:\SAMPLE\NEWCRWORK2ndPhase\WEB_API\WebApi\WebApi\bin\System.Web.Mvc.dll
+E:\SAMPLE\NEWCRWORK2ndPhase\WEB_API\WebApi\WebApi\bin\System.Web.Optimization.dll
+E:\SAMPLE\NEWCRWORK2ndPhase\WEB_API\WebApi\WebApi\bin\System.Web.Razor.dll
+E:\SAMPLE\NEWCRWORK2ndPhase\WEB_API\WebApi\WebApi\bin\System.Web.WebPages.Deployment.dll
+E:\SAMPLE\NEWCRWORK2ndPhase\WEB_API\WebApi\WebApi\bin\System.Web.WebPages.dll
+E:\SAMPLE\NEWCRWORK2ndPhase\WEB_API\WebApi\WebApi\bin\System.Web.WebPages.Razor.dll
+E:\SAMPLE\NEWCRWORK2ndPhase\WEB_API\WebApi\WebApi\bin\WebGrease.dll
+E:\SAMPLE\NEWCRWORK2ndPhase\WEB_API\WebApi\WebApi\bin\EntityFramework.xml
+E:\SAMPLE\NEWCRWORK2ndPhase\WEB_API\WebApi\WebApi\bin\EntityFramework.SqlServer.xml
+E:\SAMPLE\NEWCRWORK2ndPhase\WEB_API\WebApi\WebApi\bin\Newtonsoft.Json.xml
+E:\SAMPLE\NEWCRWORK2ndPhase\WEB_API\WebApi\WebApi\bin\System.Net.Http.Formatting.xml
+E:\SAMPLE\NEWCRWORK2ndPhase\WEB_API\WebApi\WebApi\bin\System.Web.Http.xml
+E:\SAMPLE\NEWCRWORK2ndPhase\WEB_API\WebApi\WebApi\bin\System.Web.Http.WebHost.xml
+E:\SAMPLE\NEWCRWORK2ndPhase\WEB_API\WebApi\WebApi\bin\System.Web.Helpers.xml
+E:\SAMPLE\NEWCRWORK2ndPhase\WEB_API\WebApi\WebApi\bin\System.Web.Mvc.xml
+E:\SAMPLE\NEWCRWORK2ndPhase\WEB_API\WebApi\WebApi\bin\System.Web.Optimization.xml
+E:\SAMPLE\NEWCRWORK2ndPhase\WEB_API\WebApi\WebApi\bin\System.Web.Razor.xml
+E:\SAMPLE\NEWCRWORK2ndPhase\WEB_API\WebApi\WebApi\bin\System.Web.WebPages.xml
+E:\SAMPLE\NEWCRWORK2ndPhase\WEB_API\WebApi\WebApi\bin\System.Web.WebPages.Deployment.xml
+E:\SAMPLE\NEWCRWORK2ndPhase\WEB_API\WebApi\WebApi\bin\System.Web.WebPages.Razor.xml
+E:\SAMPLE\NEWCRWORK2ndPhase\WEB_API\WebApi\WebApi\bin\Antlr3.Runtime.pdb
+E:\SAMPLE\NEWCRWORK2ndPhase\WEB_API\WebApi\WebApi\obj\Release\WebApi.csprojResolveAssemblyReference.cache
+E:\SAMPLE\NEWCRWORK2ndPhase\WEB_API\WebApi\WebApi\obj\Release\WebApi.dll
+E:\SAMPLE\NEWCRWORK2ndPhase\WEB_API\WebApi\WebApi\obj\Release\WebApi.pdb

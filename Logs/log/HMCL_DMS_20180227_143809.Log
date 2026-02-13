@@ -1,0 +1,5 @@
+
+[Log Startup at 14:38:09]
+(Ver:-10.0.14358.1000)2018-02-27 14:38:09.026 (Error) HMCL_DMS  ::  ROUTE UPLDWTHI  :: UploadWithInvce()  - Error converting data type nvarchar to bigint.
+The data for table-valued parameter "@INVBOX_DETAIL" doesn't conform to the table type of the parameter. SQL Server error is: 8114, state: 5
+The statement has been terminated.

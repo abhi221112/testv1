@@ -1,0 +1,497 @@
+D:\Projects\WEB_API\WebApi\WebApi\bin\WebApi.dll.config
+D:\Projects\WEB_API\WebApi\WebApi\bin\WebApi.dll
+D:\Projects\WEB_API\WebApi\WebApi\bin\WebApi.pdb
+D:\Projects\WEB_API\WebApi\WebApi\bin\Antlr3.Runtime.dll
+D:\Projects\WEB_API\WebApi\WebApi\bin\BcilLib.dll
+D:\Projects\WEB_API\WebApi\WebApi\bin\EntityFramework.dll
+D:\Projects\WEB_API\WebApi\WebApi\bin\EntityFramework.SqlServer.dll
+D:\Projects\WEB_API\WebApi\WebApi\bin\Microsoft.Web.Infrastructure.dll
+D:\Projects\WEB_API\WebApi\WebApi\bin\Newtonsoft.Json.dll
+D:\Projects\WEB_API\WebApi\WebApi\bin\System.Net.Http.Formatting.dll
+D:\Projects\WEB_API\WebApi\WebApi\bin\System.Web.Helpers.dll
+D:\Projects\WEB_API\WebApi\WebApi\bin\System.Web.Http.dll
+D:\Projects\WEB_API\WebApi\WebApi\bin\System.Web.Http.WebHost.dll
+D:\Projects\WEB_API\WebApi\WebApi\bin\System.Web.Mvc.dll
+D:\Projects\WEB_API\WebApi\WebApi\bin\System.Web.Optimization.dll
+D:\Projects\WEB_API\WebApi\WebApi\bin\System.Web.Razor.dll
+D:\Projects\WEB_API\WebApi\WebApi\bin\System.Web.WebPages.Deployment.dll
+D:\Projects\WEB_API\WebApi\WebApi\bin\System.Web.WebPages.dll
+D:\Projects\WEB_API\WebApi\WebApi\bin\System.Web.WebPages.Razor.dll
+D:\Projects\WEB_API\WebApi\WebApi\bin\WebGrease.dll
+D:\Projects\WEB_API\WebApi\WebApi\bin\EntityFramework.xml
+D:\Projects\WEB_API\WebApi\WebApi\bin\EntityFramework.SqlServer.xml
+D:\Projects\WEB_API\WebApi\WebApi\bin\Newtonsoft.Json.xml
+D:\Projects\WEB_API\WebApi\WebApi\bin\System.Net.Http.Formatting.xml
+D:\Projects\WEB_API\WebApi\WebApi\bin\System.Web.Http.xml
+D:\Projects\WEB_API\WebApi\WebApi\bin\System.Web.Http.WebHost.xml
+D:\Projects\WEB_API\WebApi\WebApi\bin\System.Web.Helpers.xml
+D:\Projects\WEB_API\WebApi\WebApi\bin\System.Web.Mvc.xml
+D:\Projects\WEB_API\WebApi\WebApi\bin\System.Web.Optimization.xml
+D:\Projects\WEB_API\WebApi\WebApi\bin\System.Web.Razor.xml
+D:\Projects\WEB_API\WebApi\WebApi\bin\System.Web.WebPages.xml
+D:\Projects\WEB_API\WebApi\WebApi\bin\System.Web.WebPages.Deployment.xml
+D:\Projects\WEB_API\WebApi\WebApi\bin\System.Web.WebPages.Razor.xml
+D:\Projects\WEB_API\WebApi\WebApi\bin\Antlr3.Runtime.pdb
+D:\Projects\WEB_API\WebApi\WebApi\obj\Debug\WebApi.dll
+D:\Projects\WEB_API\WebApi\WebApi\obj\Debug\WebApi.pdb
+D:\Projects\WEB_API\WebApi\WebApi\obj\Debug\ResoluteWebApi.csprojResolveAssemblyReference.cache
+D:\Projects\Resolute\WEB_API\WebApi\WebApi\bin\WebApi.dll.config
+D:\Projects\Resolute\WEB_API\WebApi\WebApi\bin\WebApi.dll
+D:\Projects\Resolute\WEB_API\WebApi\WebApi\bin\WebApi.pdb
+D:\Projects\Resolute\WEB_API\WebApi\WebApi\bin\Antlr3.Runtime.dll
+D:\Projects\Resolute\WEB_API\WebApi\WebApi\bin\BcilLib.dll
+D:\Projects\Resolute\WEB_API\WebApi\WebApi\bin\EntityFramework.dll
+D:\Projects\Resolute\WEB_API\WebApi\WebApi\bin\EntityFramework.SqlServer.dll
+D:\Projects\Resolute\WEB_API\WebApi\WebApi\bin\Microsoft.Web.Infrastructure.dll
+D:\Projects\Resolute\WEB_API\WebApi\WebApi\bin\Newtonsoft.Json.dll
+D:\Projects\Resolute\WEB_API\WebApi\WebApi\bin\System.Net.Http.Formatting.dll
+D:\Projects\Resolute\WEB_API\WebApi\WebApi\bin\System.Web.Helpers.dll
+D:\Projects\Resolute\WEB_API\WebApi\WebApi\bin\System.Web.Http.dll
+D:\Projects\Resolute\WEB_API\WebApi\WebApi\bin\System.Web.Http.WebHost.dll
+D:\Projects\Resolute\WEB_API\WebApi\WebApi\bin\System.Web.Mvc.dll
+D:\Projects\Resolute\WEB_API\WebApi\WebApi\bin\System.Web.Optimization.dll
+D:\Projects\Resolute\WEB_API\WebApi\WebApi\bin\System.Web.Razor.dll
+D:\Projects\Resolute\WEB_API\WebApi\WebApi\bin\System.Web.WebPages.Deployment.dll
+D:\Projects\Resolute\WEB_API\WebApi\WebApi\bin\System.Web.WebPages.dll
+D:\Projects\Resolute\WEB_API\WebApi\WebApi\bin\System.Web.WebPages.Razor.dll
+D:\Projects\Resolute\WEB_API\WebApi\WebApi\bin\WebGrease.dll
+D:\Projects\Resolute\WEB_API\WebApi\WebApi\bin\EntityFramework.xml
+D:\Projects\Resolute\WEB_API\WebApi\WebApi\bin\EntityFramework.SqlServer.xml
+D:\Projects\Resolute\WEB_API\WebApi\WebApi\bin\Newtonsoft.Json.xml
+D:\Projects\Resolute\WEB_API\WebApi\WebApi\bin\System.Net.Http.Formatting.xml
+D:\Projects\Resolute\WEB_API\WebApi\WebApi\bin\System.Web.Http.xml
+D:\Projects\Resolute\WEB_API\WebApi\WebApi\bin\System.Web.Http.WebHost.xml
+D:\Projects\Resolute\WEB_API\WebApi\WebApi\bin\System.Web.Helpers.xml
+D:\Projects\Resolute\WEB_API\WebApi\WebApi\bin\System.Web.Mvc.xml
+D:\Projects\Resolute\WEB_API\WebApi\WebApi\bin\System.Web.Optimization.xml
+D:\Projects\Resolute\WEB_API\WebApi\WebApi\bin\System.Web.Razor.xml
+D:\Projects\Resolute\WEB_API\WebApi\WebApi\bin\System.Web.WebPages.xml
+D:\Projects\Resolute\WEB_API\WebApi\WebApi\bin\System.Web.WebPages.Deployment.xml
+D:\Projects\Resolute\WEB_API\WebApi\WebApi\bin\System.Web.WebPages.Razor.xml
+D:\Projects\Resolute\WEB_API\WebApi\WebApi\bin\Antlr3.Runtime.pdb
+D:\Projects\Resolute\WEB_API\WebApi\WebApi\obj\Debug\WebApi.dll
+D:\Projects\Resolute\WEB_API\WebApi\WebApi\obj\Debug\WebApi.pdb
+C:\Xamarin Projects\Nitil\reldec27\WebApi\WebApi\bin\WebApi.dll.config
+C:\Xamarin Projects\Nitil\reldec27\WebApi\WebApi\bin\WebApi.dll
+C:\Xamarin Projects\Nitil\reldec27\WebApi\WebApi\bin\WebApi.pdb
+C:\Xamarin Projects\Nitil\reldec27\WebApi\WebApi\bin\Antlr3.Runtime.dll
+C:\Xamarin Projects\Nitil\reldec27\WebApi\WebApi\bin\BcilLib.dll
+C:\Xamarin Projects\Nitil\reldec27\WebApi\WebApi\bin\EntityFramework.dll
+C:\Xamarin Projects\Nitil\reldec27\WebApi\WebApi\bin\EntityFramework.SqlServer.dll
+C:\Xamarin Projects\Nitil\reldec27\WebApi\WebApi\bin\Microsoft.Web.Infrastructure.dll
+C:\Xamarin Projects\Nitil\reldec27\WebApi\WebApi\bin\Newtonsoft.Json.dll
+C:\Xamarin Projects\Nitil\reldec27\WebApi\WebApi\bin\System.Net.Http.Formatting.dll
+C:\Xamarin Projects\Nitil\reldec27\WebApi\WebApi\bin\System.Web.Helpers.dll
+C:\Xamarin Projects\Nitil\reldec27\WebApi\WebApi\bin\System.Web.Http.dll
+C:\Xamarin Projects\Nitil\reldec27\WebApi\WebApi\bin\System.Web.Http.WebHost.dll
+C:\Xamarin Projects\Nitil\reldec27\WebApi\WebApi\bin\System.Web.Mvc.dll
+C:\Xamarin Projects\Nitil\reldec27\WebApi\WebApi\bin\System.Web.Optimization.dll
+C:\Xamarin Projects\Nitil\reldec27\WebApi\WebApi\bin\System.Web.Razor.dll
+C:\Xamarin Projects\Nitil\reldec27\WebApi\WebApi\bin\System.Web.WebPages.Deployment.dll
+C:\Xamarin Projects\Nitil\reldec27\WebApi\WebApi\bin\System.Web.WebPages.dll
+C:\Xamarin Projects\Nitil\reldec27\WebApi\WebApi\bin\System.Web.WebPages.Razor.dll
+C:\Xamarin Projects\Nitil\reldec27\WebApi\WebApi\bin\WebGrease.dll
+C:\Xamarin Projects\Nitil\reldec27\WebApi\WebApi\bin\EntityFramework.xml
+C:\Xamarin Projects\Nitil\reldec27\WebApi\WebApi\bin\EntityFramework.SqlServer.xml
+C:\Xamarin Projects\Nitil\reldec27\WebApi\WebApi\bin\Newtonsoft.Json.xml
+C:\Xamarin Projects\Nitil\reldec27\WebApi\WebApi\bin\System.Net.Http.Formatting.xml
+C:\Xamarin Projects\Nitil\reldec27\WebApi\WebApi\bin\System.Web.Http.xml
+C:\Xamarin Projects\Nitil\reldec27\WebApi\WebApi\bin\System.Web.Http.WebHost.xml
+C:\Xamarin Projects\Nitil\reldec27\WebApi\WebApi\bin\System.Web.Helpers.xml
+C:\Xamarin Projects\Nitil\reldec27\WebApi\WebApi\bin\System.Web.Mvc.xml
+C:\Xamarin Projects\Nitil\reldec27\WebApi\WebApi\bin\System.Web.Optimization.xml
+C:\Xamarin Projects\Nitil\reldec27\WebApi\WebApi\bin\System.Web.Razor.xml
+C:\Xamarin Projects\Nitil\reldec27\WebApi\WebApi\bin\System.Web.WebPages.xml
+C:\Xamarin Projects\Nitil\reldec27\WebApi\WebApi\bin\System.Web.WebPages.Deployment.xml
+C:\Xamarin Projects\Nitil\reldec27\WebApi\WebApi\bin\System.Web.WebPages.Razor.xml
+C:\Xamarin Projects\Nitil\reldec27\WebApi\WebApi\bin\Antlr3.Runtime.pdb
+C:\Xamarin Projects\Nitil\reldec27\WebApi\WebApi\obj\Debug\ResoluteWebApi.csproj.CoreCompileInputs.cache
+C:\Xamarin Projects\Nitil\reldec27\WebApi\WebApi\obj\Debug\ResoluteWebApi.csproj.CopyComplete
+C:\Xamarin Projects\Nitil\reldec27\WebApi\WebApi\obj\Debug\WebApi.dll
+C:\Xamarin Projects\Nitil\reldec27\WebApi\WebApi\obj\Debug\WebApi.pdb
+C:\Xamarin Projects\Nitil\reldec27\WebApi\WebApi\obj\Debug\ResoluteWebApi.csprojAssemblyReference.cache
+D:\Projects\Resolute\wetransfer-089d29\WebApi\WebApi\WebApi\bin\WebApi.dll.config
+D:\Projects\Resolute\wetransfer-089d29\WebApi\WebApi\WebApi\bin\WebApi.dll
+D:\Projects\Resolute\wetransfer-089d29\WebApi\WebApi\WebApi\bin\WebApi.pdb
+D:\Projects\Resolute\wetransfer-089d29\WebApi\WebApi\WebApi\bin\Antlr3.Runtime.dll
+D:\Projects\Resolute\wetransfer-089d29\WebApi\WebApi\WebApi\bin\BcilLib.dll
+D:\Projects\Resolute\wetransfer-089d29\WebApi\WebApi\WebApi\bin\EntityFramework.dll
+D:\Projects\Resolute\wetransfer-089d29\WebApi\WebApi\WebApi\bin\EntityFramework.SqlServer.dll
+D:\Projects\Resolute\wetransfer-089d29\WebApi\WebApi\WebApi\bin\Microsoft.Web.Infrastructure.dll
+D:\Projects\Resolute\wetransfer-089d29\WebApi\WebApi\WebApi\bin\Newtonsoft.Json.dll
+D:\Projects\Resolute\wetransfer-089d29\WebApi\WebApi\WebApi\bin\System.Net.Http.Formatting.dll
+D:\Projects\Resolute\wetransfer-089d29\WebApi\WebApi\WebApi\bin\System.Web.Helpers.dll
+D:\Projects\Resolute\wetransfer-089d29\WebApi\WebApi\WebApi\bin\System.Web.Http.dll
+D:\Projects\Resolute\wetransfer-089d29\WebApi\WebApi\WebApi\bin\System.Web.Http.WebHost.dll
+D:\Projects\Resolute\wetransfer-089d29\WebApi\WebApi\WebApi\bin\System.Web.Mvc.dll
+D:\Projects\Resolute\wetransfer-089d29\WebApi\WebApi\WebApi\bin\System.Web.Optimization.dll
+D:\Projects\Resolute\wetransfer-089d29\WebApi\WebApi\WebApi\bin\System.Web.Razor.dll
+D:\Projects\Resolute\wetransfer-089d29\WebApi\WebApi\WebApi\bin\System.Web.WebPages.Deployment.dll
+D:\Projects\Resolute\wetransfer-089d29\WebApi\WebApi\WebApi\bin\System.Web.WebPages.dll
+D:\Projects\Resolute\wetransfer-089d29\WebApi\WebApi\WebApi\bin\System.Web.WebPages.Razor.dll
+D:\Projects\Resolute\wetransfer-089d29\WebApi\WebApi\WebApi\bin\WebGrease.dll
+D:\Projects\Resolute\wetransfer-089d29\WebApi\WebApi\WebApi\bin\EntityFramework.xml
+D:\Projects\Resolute\wetransfer-089d29\WebApi\WebApi\WebApi\bin\EntityFramework.SqlServer.xml
+D:\Projects\Resolute\wetransfer-089d29\WebApi\WebApi\WebApi\bin\Newtonsoft.Json.xml
+D:\Projects\Resolute\wetransfer-089d29\WebApi\WebApi\WebApi\bin\System.Net.Http.Formatting.xml
+D:\Projects\Resolute\wetransfer-089d29\WebApi\WebApi\WebApi\bin\System.Web.Http.xml
+D:\Projects\Resolute\wetransfer-089d29\WebApi\WebApi\WebApi\bin\System.Web.Http.WebHost.xml
+D:\Projects\Resolute\wetransfer-089d29\WebApi\WebApi\WebApi\bin\System.Web.Helpers.xml
+D:\Projects\Resolute\wetransfer-089d29\WebApi\WebApi\WebApi\bin\System.Web.Mvc.xml
+D:\Projects\Resolute\wetransfer-089d29\WebApi\WebApi\WebApi\bin\System.Web.Optimization.xml
+D:\Projects\Resolute\wetransfer-089d29\WebApi\WebApi\WebApi\bin\System.Web.Razor.xml
+D:\Projects\Resolute\wetransfer-089d29\WebApi\WebApi\WebApi\bin\System.Web.WebPages.xml
+D:\Projects\Resolute\wetransfer-089d29\WebApi\WebApi\WebApi\bin\System.Web.WebPages.Deployment.xml
+D:\Projects\Resolute\wetransfer-089d29\WebApi\WebApi\WebApi\bin\System.Web.WebPages.Razor.xml
+D:\Projects\Resolute\wetransfer-089d29\WebApi\WebApi\WebApi\bin\Antlr3.Runtime.pdb
+D:\Projects\Resolute\wetransfer-089d29\WebApi\WebApi\WebApi\obj\Debug\WebApi.dll
+D:\Projects\Resolute\wetransfer-089d29\WebApi\WebApi\WebApi\obj\Debug\WebApi.pdb
+D:\Projects\Resolute\wetransfer-089d29\LATESTCODE\LATESTCODE\WebApi\WebApi\WebApi\bin\WebApi.dll.config
+D:\Projects\Resolute\wetransfer-089d29\LATESTCODE\LATESTCODE\WebApi\WebApi\WebApi\bin\WebApi.dll
+D:\Projects\Resolute\wetransfer-089d29\LATESTCODE\LATESTCODE\WebApi\WebApi\WebApi\bin\WebApi.pdb
+D:\Projects\Resolute\wetransfer-089d29\LATESTCODE\LATESTCODE\WebApi\WebApi\WebApi\bin\Antlr3.Runtime.dll
+D:\Projects\Resolute\wetransfer-089d29\LATESTCODE\LATESTCODE\WebApi\WebApi\WebApi\bin\BcilLib.dll
+D:\Projects\Resolute\wetransfer-089d29\LATESTCODE\LATESTCODE\WebApi\WebApi\WebApi\bin\EntityFramework.dll
+D:\Projects\Resolute\wetransfer-089d29\LATESTCODE\LATESTCODE\WebApi\WebApi\WebApi\bin\EntityFramework.SqlServer.dll
+D:\Projects\Resolute\wetransfer-089d29\LATESTCODE\LATESTCODE\WebApi\WebApi\WebApi\bin\Microsoft.Web.Infrastructure.dll
+D:\Projects\Resolute\wetransfer-089d29\LATESTCODE\LATESTCODE\WebApi\WebApi\WebApi\bin\Newtonsoft.Json.dll
+D:\Projects\Resolute\wetransfer-089d29\LATESTCODE\LATESTCODE\WebApi\WebApi\WebApi\bin\System.Net.Http.Formatting.dll
+D:\Projects\Resolute\wetransfer-089d29\LATESTCODE\LATESTCODE\WebApi\WebApi\WebApi\bin\System.Web.Helpers.dll
+D:\Projects\Resolute\wetransfer-089d29\LATESTCODE\LATESTCODE\WebApi\WebApi\WebApi\bin\System.Web.Http.dll
+D:\Projects\Resolute\wetransfer-089d29\LATESTCODE\LATESTCODE\WebApi\WebApi\WebApi\bin\System.Web.Http.WebHost.dll
+D:\Projects\Resolute\wetransfer-089d29\LATESTCODE\LATESTCODE\WebApi\WebApi\WebApi\bin\System.Web.Mvc.dll
+D:\Projects\Resolute\wetransfer-089d29\LATESTCODE\LATESTCODE\WebApi\WebApi\WebApi\bin\System.Web.Optimization.dll
+D:\Projects\Resolute\wetransfer-089d29\LATESTCODE\LATESTCODE\WebApi\WebApi\WebApi\bin\System.Web.Razor.dll
+D:\Projects\Resolute\wetransfer-089d29\LATESTCODE\LATESTCODE\WebApi\WebApi\WebApi\bin\System.Web.WebPages.Deployment.dll
+D:\Projects\Resolute\wetransfer-089d29\LATESTCODE\LATESTCODE\WebApi\WebApi\WebApi\bin\System.Web.WebPages.dll
+D:\Projects\Resolute\wetransfer-089d29\LATESTCODE\LATESTCODE\WebApi\WebApi\WebApi\bin\System.Web.WebPages.Razor.dll
+D:\Projects\Resolute\wetransfer-089d29\LATESTCODE\LATESTCODE\WebApi\WebApi\WebApi\bin\WebGrease.dll
+D:\Projects\Resolute\wetransfer-089d29\LATESTCODE\LATESTCODE\WebApi\WebApi\WebApi\bin\EntityFramework.xml
+D:\Projects\Resolute\wetransfer-089d29\LATESTCODE\LATESTCODE\WebApi\WebApi\WebApi\bin\EntityFramework.SqlServer.xml
+D:\Projects\Resolute\wetransfer-089d29\LATESTCODE\LATESTCODE\WebApi\WebApi\WebApi\bin\Newtonsoft.Json.xml
+D:\Projects\Resolute\wetransfer-089d29\LATESTCODE\LATESTCODE\WebApi\WebApi\WebApi\bin\System.Net.Http.Formatting.xml
+D:\Projects\Resolute\wetransfer-089d29\LATESTCODE\LATESTCODE\WebApi\WebApi\WebApi\bin\System.Web.Http.xml
+D:\Projects\Resolute\wetransfer-089d29\LATESTCODE\LATESTCODE\WebApi\WebApi\WebApi\bin\System.Web.Http.WebHost.xml
+D:\Projects\Resolute\wetransfer-089d29\LATESTCODE\LATESTCODE\WebApi\WebApi\WebApi\bin\System.Web.Helpers.xml
+D:\Projects\Resolute\wetransfer-089d29\LATESTCODE\LATESTCODE\WebApi\WebApi\WebApi\bin\System.Web.Mvc.xml
+D:\Projects\Resolute\wetransfer-089d29\LATESTCODE\LATESTCODE\WebApi\WebApi\WebApi\bin\System.Web.Optimization.xml
+D:\Projects\Resolute\wetransfer-089d29\LATESTCODE\LATESTCODE\WebApi\WebApi\WebApi\bin\System.Web.Razor.xml
+D:\Projects\Resolute\wetransfer-089d29\LATESTCODE\LATESTCODE\WebApi\WebApi\WebApi\bin\System.Web.WebPages.xml
+D:\Projects\Resolute\wetransfer-089d29\LATESTCODE\LATESTCODE\WebApi\WebApi\WebApi\bin\System.Web.WebPages.Deployment.xml
+D:\Projects\Resolute\wetransfer-089d29\LATESTCODE\LATESTCODE\WebApi\WebApi\WebApi\bin\System.Web.WebPages.Razor.xml
+D:\Projects\Resolute\wetransfer-089d29\LATESTCODE\LATESTCODE\WebApi\WebApi\WebApi\bin\Antlr3.Runtime.pdb
+D:\Projects\Resolute\wetransfer-089d29\LATESTCODE\LATESTCODE\WebApi\WebApi\WebApi\obj\Debug\ResoluteWebApi.csprojResolveAssemblyReference.cache
+D:\Projects\Resolute\wetransfer-089d29\LATESTCODE\LATESTCODE\WebApi\WebApi\WebApi\obj\Debug\WebApi.dll
+D:\Projects\Resolute\wetransfer-089d29\LATESTCODE\LATESTCODE\WebApi\WebApi\WebApi\obj\Debug\WebApi.pdb
+D:\OLD_PROJECTS\PERSONAL\PERSONAL\Venkat_projects\RESOLUTE\LATESTCODE\WebApi\WebApi\WebApi\bin\WebApi.dll.config
+D:\OLD_PROJECTS\PERSONAL\PERSONAL\Venkat_projects\RESOLUTE\LATESTCODE\WebApi\WebApi\WebApi\bin\WebApi.dll
+D:\OLD_PROJECTS\PERSONAL\PERSONAL\Venkat_projects\RESOLUTE\LATESTCODE\WebApi\WebApi\WebApi\bin\WebApi.pdb
+D:\OLD_PROJECTS\PERSONAL\PERSONAL\Venkat_projects\RESOLUTE\LATESTCODE\WebApi\WebApi\WebApi\bin\Antlr3.Runtime.dll
+D:\OLD_PROJECTS\PERSONAL\PERSONAL\Venkat_projects\RESOLUTE\LATESTCODE\WebApi\WebApi\WebApi\bin\BcilLib.dll
+D:\OLD_PROJECTS\PERSONAL\PERSONAL\Venkat_projects\RESOLUTE\LATESTCODE\WebApi\WebApi\WebApi\bin\EntityFramework.dll
+D:\OLD_PROJECTS\PERSONAL\PERSONAL\Venkat_projects\RESOLUTE\LATESTCODE\WebApi\WebApi\WebApi\bin\EntityFramework.SqlServer.dll
+D:\OLD_PROJECTS\PERSONAL\PERSONAL\Venkat_projects\RESOLUTE\LATESTCODE\WebApi\WebApi\WebApi\bin\Microsoft.Web.Infrastructure.dll
+D:\OLD_PROJECTS\PERSONAL\PERSONAL\Venkat_projects\RESOLUTE\LATESTCODE\WebApi\WebApi\WebApi\bin\Newtonsoft.Json.dll
+D:\OLD_PROJECTS\PERSONAL\PERSONAL\Venkat_projects\RESOLUTE\LATESTCODE\WebApi\WebApi\WebApi\bin\System.Net.Http.Formatting.dll
+D:\OLD_PROJECTS\PERSONAL\PERSONAL\Venkat_projects\RESOLUTE\LATESTCODE\WebApi\WebApi\WebApi\bin\System.Web.Helpers.dll
+D:\OLD_PROJECTS\PERSONAL\PERSONAL\Venkat_projects\RESOLUTE\LATESTCODE\WebApi\WebApi\WebApi\bin\System.Web.Http.dll
+D:\OLD_PROJECTS\PERSONAL\PERSONAL\Venkat_projects\RESOLUTE\LATESTCODE\WebApi\WebApi\WebApi\bin\System.Web.Http.WebHost.dll
+D:\OLD_PROJECTS\PERSONAL\PERSONAL\Venkat_projects\RESOLUTE\LATESTCODE\WebApi\WebApi\WebApi\bin\System.Web.Mvc.dll
+D:\OLD_PROJECTS\PERSONAL\PERSONAL\Venkat_projects\RESOLUTE\LATESTCODE\WebApi\WebApi\WebApi\bin\System.Web.Optimization.dll
+D:\OLD_PROJECTS\PERSONAL\PERSONAL\Venkat_projects\RESOLUTE\LATESTCODE\WebApi\WebApi\WebApi\bin\System.Web.Razor.dll
+D:\OLD_PROJECTS\PERSONAL\PERSONAL\Venkat_projects\RESOLUTE\LATESTCODE\WebApi\WebApi\WebApi\bin\System.Web.WebPages.Deployment.dll
+D:\OLD_PROJECTS\PERSONAL\PERSONAL\Venkat_projects\RESOLUTE\LATESTCODE\WebApi\WebApi\WebApi\bin\System.Web.WebPages.dll
+D:\OLD_PROJECTS\PERSONAL\PERSONAL\Venkat_projects\RESOLUTE\LATESTCODE\WebApi\WebApi\WebApi\bin\System.Web.WebPages.Razor.dll
+D:\OLD_PROJECTS\PERSONAL\PERSONAL\Venkat_projects\RESOLUTE\LATESTCODE\WebApi\WebApi\WebApi\bin\WebGrease.dll
+D:\OLD_PROJECTS\PERSONAL\PERSONAL\Venkat_projects\RESOLUTE\LATESTCODE\WebApi\WebApi\WebApi\bin\EntityFramework.xml
+D:\OLD_PROJECTS\PERSONAL\PERSONAL\Venkat_projects\RESOLUTE\LATESTCODE\WebApi\WebApi\WebApi\bin\EntityFramework.SqlServer.xml
+D:\OLD_PROJECTS\PERSONAL\PERSONAL\Venkat_projects\RESOLUTE\LATESTCODE\WebApi\WebApi\WebApi\bin\Newtonsoft.Json.xml
+D:\OLD_PROJECTS\PERSONAL\PERSONAL\Venkat_projects\RESOLUTE\LATESTCODE\WebApi\WebApi\WebApi\bin\System.Net.Http.Formatting.xml
+D:\OLD_PROJECTS\PERSONAL\PERSONAL\Venkat_projects\RESOLUTE\LATESTCODE\WebApi\WebApi\WebApi\bin\System.Web.Http.xml
+D:\OLD_PROJECTS\PERSONAL\PERSONAL\Venkat_projects\RESOLUTE\LATESTCODE\WebApi\WebApi\WebApi\bin\System.Web.Http.WebHost.xml
+D:\OLD_PROJECTS\PERSONAL\PERSONAL\Venkat_projects\RESOLUTE\LATESTCODE\WebApi\WebApi\WebApi\bin\System.Web.Helpers.xml
+D:\OLD_PROJECTS\PERSONAL\PERSONAL\Venkat_projects\RESOLUTE\LATESTCODE\WebApi\WebApi\WebApi\bin\System.Web.Mvc.xml
+D:\OLD_PROJECTS\PERSONAL\PERSONAL\Venkat_projects\RESOLUTE\LATESTCODE\WebApi\WebApi\WebApi\bin\System.Web.Optimization.xml
+D:\OLD_PROJECTS\PERSONAL\PERSONAL\Venkat_projects\RESOLUTE\LATESTCODE\WebApi\WebApi\WebApi\bin\System.Web.Razor.xml
+D:\OLD_PROJECTS\PERSONAL\PERSONAL\Venkat_projects\RESOLUTE\LATESTCODE\WebApi\WebApi\WebApi\bin\System.Web.WebPages.xml
+D:\OLD_PROJECTS\PERSONAL\PERSONAL\Venkat_projects\RESOLUTE\LATESTCODE\WebApi\WebApi\WebApi\bin\System.Web.WebPages.Deployment.xml
+D:\OLD_PROJECTS\PERSONAL\PERSONAL\Venkat_projects\RESOLUTE\LATESTCODE\WebApi\WebApi\WebApi\bin\System.Web.WebPages.Razor.xml
+D:\OLD_PROJECTS\PERSONAL\PERSONAL\Venkat_projects\RESOLUTE\LATESTCODE\WebApi\WebApi\WebApi\bin\Antlr3.Runtime.pdb
+D:\OLD_PROJECTS\PERSONAL\PERSONAL\Venkat_projects\RESOLUTE\LATESTCODE\WebApi\WebApi\WebApi\obj\Debug\ResoluteWebApi.csproj.AssemblyReference.cache
+D:\OLD_PROJECTS\PERSONAL\PERSONAL\Venkat_projects\RESOLUTE\LATESTCODE\WebApi\WebApi\WebApi\obj\Debug\ResoluteWebApi.csproj.CoreCompileInputs.cache
+D:\OLD_PROJECTS\PERSONAL\PERSONAL\Venkat_projects\RESOLUTE\LATESTCODE\WebApi\WebApi\WebApi\obj\Debug\ResoluteWebApi.csproj.CopyComplete
+D:\OLD_PROJECTS\PERSONAL\PERSONAL\Venkat_projects\RESOLUTE\LATESTCODE\WebApi\WebApi\WebApi\obj\Debug\WebApi.dll
+D:\OLD_PROJECTS\PERSONAL\PERSONAL\Venkat_projects\RESOLUTE\LATESTCODE\WebApi\WebApi\WebApi\obj\Debug\WebApi.pdb
+D:\DensoSupplierApp\WebAPIFinal\WebApi\WebApi\obj\Debug\ResoluteWebApi.csproj.CoreCompileInputs.cache
+D:\DensoSupplierApp\WebAPIFinal\WebApi\WebApi\obj\Debug\WebApi.dll
+D:\DensoSupplierApp\WebAPIFinal\WebApi\WebApi\obj\Debug\WebApi.pdb
+D:\DensoSupplierApp\WebAPIFinal\WebApi\WebApi\bin\WebApi.dll.config
+D:\DensoSupplierApp\WebAPIFinal\WebApi\WebApi\bin\WebApi.dll
+D:\DensoSupplierApp\WebAPIFinal\WebApi\WebApi\bin\WebApi.pdb
+D:\DensoSupplierApp\WebAPIFinal\WebApi\WebApi\bin\Antlr3.Runtime.dll
+D:\DensoSupplierApp\WebAPIFinal\WebApi\WebApi\bin\EntityFramework.dll
+D:\DensoSupplierApp\WebAPIFinal\WebApi\WebApi\bin\EntityFramework.SqlServer.dll
+D:\DensoSupplierApp\WebAPIFinal\WebApi\WebApi\bin\Microsoft.Web.Infrastructure.dll
+D:\DensoSupplierApp\WebAPIFinal\WebApi\WebApi\bin\Newtonsoft.Json.dll
+D:\DensoSupplierApp\WebAPIFinal\WebApi\WebApi\bin\SatoLib.dll
+D:\DensoSupplierApp\WebAPIFinal\WebApi\WebApi\bin\System.Net.Http.Formatting.dll
+D:\DensoSupplierApp\WebAPIFinal\WebApi\WebApi\bin\System.Web.Helpers.dll
+D:\DensoSupplierApp\WebAPIFinal\WebApi\WebApi\bin\System.Web.Http.dll
+D:\DensoSupplierApp\WebAPIFinal\WebApi\WebApi\bin\System.Web.Http.WebHost.dll
+D:\DensoSupplierApp\WebAPIFinal\WebApi\WebApi\bin\System.Web.Mvc.dll
+D:\DensoSupplierApp\WebAPIFinal\WebApi\WebApi\bin\System.Web.Optimization.dll
+D:\DensoSupplierApp\WebAPIFinal\WebApi\WebApi\bin\System.Web.Razor.dll
+D:\DensoSupplierApp\WebAPIFinal\WebApi\WebApi\bin\System.Web.WebPages.Deployment.dll
+D:\DensoSupplierApp\WebAPIFinal\WebApi\WebApi\bin\System.Web.WebPages.dll
+D:\DensoSupplierApp\WebAPIFinal\WebApi\WebApi\bin\System.Web.WebPages.Razor.dll
+D:\DensoSupplierApp\WebAPIFinal\WebApi\WebApi\bin\WebGrease.dll
+D:\DensoSupplierApp\WebAPIFinal\WebApi\WebApi\bin\EntityFramework.xml
+D:\DensoSupplierApp\WebAPIFinal\WebApi\WebApi\bin\EntityFramework.SqlServer.xml
+D:\DensoSupplierApp\WebAPIFinal\WebApi\WebApi\bin\Newtonsoft.Json.xml
+D:\DensoSupplierApp\WebAPIFinal\WebApi\WebApi\bin\System.Net.Http.Formatting.xml
+D:\DensoSupplierApp\WebAPIFinal\WebApi\WebApi\bin\System.Web.Http.xml
+D:\DensoSupplierApp\WebAPIFinal\WebApi\WebApi\bin\System.Web.Http.WebHost.xml
+D:\DensoSupplierApp\WebAPIFinal\WebApi\WebApi\bin\System.Web.Helpers.xml
+D:\DensoSupplierApp\WebAPIFinal\WebApi\WebApi\bin\System.Web.Mvc.xml
+D:\DensoSupplierApp\WebAPIFinal\WebApi\WebApi\bin\System.Web.Optimization.xml
+D:\DensoSupplierApp\WebAPIFinal\WebApi\WebApi\bin\System.Web.Razor.xml
+D:\DensoSupplierApp\WebAPIFinal\WebApi\WebApi\bin\System.Web.WebPages.xml
+D:\DensoSupplierApp\WebAPIFinal\WebApi\WebApi\bin\System.Web.WebPages.Deployment.xml
+D:\DensoSupplierApp\WebAPIFinal\WebApi\WebApi\bin\System.Web.WebPages.Razor.xml
+D:\DensoSupplierApp\WebAPIFinal\WebApi\WebApi\bin\Antlr3.Runtime.pdb
+D:\DensoSupplierApp\WebAPIFinal\WebApi\WebApi\obj\Debug\ResoluteWebApi.csproj.CopyComplete
+D:\DensoSupplierApp\WebAPIFinal\WebApi\WebApi\obj\Debug\ResoluteWebApi.csprojAssemblyReference.cache
+D:\Projects\Denso Sup Mgt\Code\WebApi\WebApi\bin\WebApi.dll.config
+D:\Projects\Denso Sup Mgt\Code\WebApi\WebApi\bin\WebApi.dll
+D:\Projects\Denso Sup Mgt\Code\WebApi\WebApi\bin\WebApi.pdb
+D:\Projects\Denso Sup Mgt\Code\WebApi\WebApi\bin\Antlr3.Runtime.dll
+D:\Projects\Denso Sup Mgt\Code\WebApi\WebApi\bin\EntityFramework.dll
+D:\Projects\Denso Sup Mgt\Code\WebApi\WebApi\bin\EntityFramework.SqlServer.dll
+D:\Projects\Denso Sup Mgt\Code\WebApi\WebApi\bin\Microsoft.Web.Infrastructure.dll
+D:\Projects\Denso Sup Mgt\Code\WebApi\WebApi\bin\Newtonsoft.Json.dll
+D:\Projects\Denso Sup Mgt\Code\WebApi\WebApi\bin\SatoLib.dll
+D:\Projects\Denso Sup Mgt\Code\WebApi\WebApi\bin\System.Net.Http.Formatting.dll
+D:\Projects\Denso Sup Mgt\Code\WebApi\WebApi\bin\System.Web.Helpers.dll
+D:\Projects\Denso Sup Mgt\Code\WebApi\WebApi\bin\System.Web.Http.dll
+D:\Projects\Denso Sup Mgt\Code\WebApi\WebApi\bin\System.Web.Http.WebHost.dll
+D:\Projects\Denso Sup Mgt\Code\WebApi\WebApi\bin\System.Web.Mvc.dll
+D:\Projects\Denso Sup Mgt\Code\WebApi\WebApi\bin\System.Web.Optimization.dll
+D:\Projects\Denso Sup Mgt\Code\WebApi\WebApi\bin\System.Web.Razor.dll
+D:\Projects\Denso Sup Mgt\Code\WebApi\WebApi\bin\System.Web.WebPages.Deployment.dll
+D:\Projects\Denso Sup Mgt\Code\WebApi\WebApi\bin\System.Web.WebPages.dll
+D:\Projects\Denso Sup Mgt\Code\WebApi\WebApi\bin\System.Web.WebPages.Razor.dll
+D:\Projects\Denso Sup Mgt\Code\WebApi\WebApi\bin\WebGrease.dll
+D:\Projects\Denso Sup Mgt\Code\WebApi\WebApi\bin\EntityFramework.xml
+D:\Projects\Denso Sup Mgt\Code\WebApi\WebApi\bin\EntityFramework.SqlServer.xml
+D:\Projects\Denso Sup Mgt\Code\WebApi\WebApi\bin\Newtonsoft.Json.xml
+D:\Projects\Denso Sup Mgt\Code\WebApi\WebApi\bin\System.Net.Http.Formatting.xml
+D:\Projects\Denso Sup Mgt\Code\WebApi\WebApi\bin\System.Web.Http.xml
+D:\Projects\Denso Sup Mgt\Code\WebApi\WebApi\bin\System.Web.Http.WebHost.xml
+D:\Projects\Denso Sup Mgt\Code\WebApi\WebApi\bin\System.Web.Helpers.xml
+D:\Projects\Denso Sup Mgt\Code\WebApi\WebApi\bin\System.Web.Mvc.xml
+D:\Projects\Denso Sup Mgt\Code\WebApi\WebApi\bin\System.Web.Optimization.xml
+D:\Projects\Denso Sup Mgt\Code\WebApi\WebApi\bin\System.Web.Razor.xml
+D:\Projects\Denso Sup Mgt\Code\WebApi\WebApi\bin\System.Web.WebPages.xml
+D:\Projects\Denso Sup Mgt\Code\WebApi\WebApi\bin\System.Web.WebPages.Deployment.xml
+D:\Projects\Denso Sup Mgt\Code\WebApi\WebApi\bin\System.Web.WebPages.Razor.xml
+D:\Projects\Denso Sup Mgt\Code\WebApi\WebApi\bin\Antlr3.Runtime.pdb
+D:\Projects\Denso Sup Mgt\Code\WebApi\WebApi\obj\Debug\ResoluteWebApi.csproj.AssemblyReference.cache
+D:\Projects\Denso Sup Mgt\Code\WebApi\WebApi\obj\Debug\ResoluteWebApi.csproj.CoreCompileInputs.cache
+D:\Projects\Denso Sup Mgt\Code\WebApi\WebApi\obj\Debug\ResoluteWebApi.csproj.CopyComplete
+D:\Projects\Denso Sup Mgt\Code\WebApi\WebApi\obj\Debug\WebApi.dll
+D:\Projects\Denso Sup Mgt\Code\WebApi\WebApi\obj\Debug\WebApi.pdb
+D:\Projects\Denso\Sup Mgt\WebApi\WebApi\bin\WebApi.dll.config
+D:\Projects\Denso\Sup Mgt\WebApi\WebApi\bin\WebApi.dll
+D:\Projects\Denso\Sup Mgt\WebApi\WebApi\bin\WebApi.pdb
+D:\Projects\Denso\Sup Mgt\WebApi\WebApi\bin\Antlr3.Runtime.dll
+D:\Projects\Denso\Sup Mgt\WebApi\WebApi\bin\EntityFramework.dll
+D:\Projects\Denso\Sup Mgt\WebApi\WebApi\bin\EntityFramework.SqlServer.dll
+D:\Projects\Denso\Sup Mgt\WebApi\WebApi\bin\Microsoft.Web.Infrastructure.dll
+D:\Projects\Denso\Sup Mgt\WebApi\WebApi\bin\Newtonsoft.Json.dll
+D:\Projects\Denso\Sup Mgt\WebApi\WebApi\bin\SatoLib.dll
+D:\Projects\Denso\Sup Mgt\WebApi\WebApi\bin\System.Net.Http.Formatting.dll
+D:\Projects\Denso\Sup Mgt\WebApi\WebApi\bin\System.Web.Helpers.dll
+D:\Projects\Denso\Sup Mgt\WebApi\WebApi\bin\System.Web.Http.dll
+D:\Projects\Denso\Sup Mgt\WebApi\WebApi\bin\System.Web.Http.WebHost.dll
+D:\Projects\Denso\Sup Mgt\WebApi\WebApi\bin\System.Web.Mvc.dll
+D:\Projects\Denso\Sup Mgt\WebApi\WebApi\bin\System.Web.Optimization.dll
+D:\Projects\Denso\Sup Mgt\WebApi\WebApi\bin\System.Web.Razor.dll
+D:\Projects\Denso\Sup Mgt\WebApi\WebApi\bin\System.Web.WebPages.Deployment.dll
+D:\Projects\Denso\Sup Mgt\WebApi\WebApi\bin\System.Web.WebPages.dll
+D:\Projects\Denso\Sup Mgt\WebApi\WebApi\bin\System.Web.WebPages.Razor.dll
+D:\Projects\Denso\Sup Mgt\WebApi\WebApi\bin\WebGrease.dll
+D:\Projects\Denso\Sup Mgt\WebApi\WebApi\bin\EntityFramework.xml
+D:\Projects\Denso\Sup Mgt\WebApi\WebApi\bin\EntityFramework.SqlServer.xml
+D:\Projects\Denso\Sup Mgt\WebApi\WebApi\bin\Newtonsoft.Json.xml
+D:\Projects\Denso\Sup Mgt\WebApi\WebApi\bin\System.Net.Http.Formatting.xml
+D:\Projects\Denso\Sup Mgt\WebApi\WebApi\bin\System.Web.Http.xml
+D:\Projects\Denso\Sup Mgt\WebApi\WebApi\bin\System.Web.Http.WebHost.xml
+D:\Projects\Denso\Sup Mgt\WebApi\WebApi\bin\System.Web.Helpers.xml
+D:\Projects\Denso\Sup Mgt\WebApi\WebApi\bin\System.Web.Mvc.xml
+D:\Projects\Denso\Sup Mgt\WebApi\WebApi\bin\System.Web.Optimization.xml
+D:\Projects\Denso\Sup Mgt\WebApi\WebApi\bin\System.Web.Razor.xml
+D:\Projects\Denso\Sup Mgt\WebApi\WebApi\bin\System.Web.WebPages.xml
+D:\Projects\Denso\Sup Mgt\WebApi\WebApi\bin\System.Web.WebPages.Deployment.xml
+D:\Projects\Denso\Sup Mgt\WebApi\WebApi\bin\System.Web.WebPages.Razor.xml
+D:\Projects\Denso\Sup Mgt\WebApi\WebApi\bin\Antlr3.Runtime.pdb
+D:\Projects\Denso\Sup Mgt\WebApi\WebApi\obj\Debug\ResoluteWebApi.csproj.AssemblyReference.cache
+D:\Projects\Denso\Sup Mgt\WebApi\WebApi\obj\Debug\ResoluteWebApi.csproj.CoreCompileInputs.cache
+D:\Projects\Denso\Sup Mgt\WebApi\WebApi\obj\Debug\Resolute.58D8761E.Up2Date
+D:\Projects\Denso\Sup Mgt\WebApi\WebApi\obj\Debug\WebApi.dll
+D:\Projects\Denso\Sup Mgt\WebApi\WebApi\obj\Debug\WebApi.pdb
+D:\Projects\Denso\Sup Mgt\DensoSupplierMgtPrintingAppWithApi\WebApi\WebApi\bin\WebApi.dll.config
+D:\Projects\Denso\Sup Mgt\DensoSupplierMgtPrintingAppWithApi\WebApi\WebApi\bin\WebApi.dll
+D:\Projects\Denso\Sup Mgt\DensoSupplierMgtPrintingAppWithApi\WebApi\WebApi\bin\WebApi.pdb
+D:\Projects\Denso\Sup Mgt\DensoSupplierMgtPrintingAppWithApi\WebApi\WebApi\bin\Antlr3.Runtime.dll
+D:\Projects\Denso\Sup Mgt\DensoSupplierMgtPrintingAppWithApi\WebApi\WebApi\bin\EntityFramework.dll
+D:\Projects\Denso\Sup Mgt\DensoSupplierMgtPrintingAppWithApi\WebApi\WebApi\bin\EntityFramework.SqlServer.dll
+D:\Projects\Denso\Sup Mgt\DensoSupplierMgtPrintingAppWithApi\WebApi\WebApi\bin\Microsoft.Web.Infrastructure.dll
+D:\Projects\Denso\Sup Mgt\DensoSupplierMgtPrintingAppWithApi\WebApi\WebApi\bin\Newtonsoft.Json.dll
+D:\Projects\Denso\Sup Mgt\DensoSupplierMgtPrintingAppWithApi\WebApi\WebApi\bin\SatoLib.dll
+D:\Projects\Denso\Sup Mgt\DensoSupplierMgtPrintingAppWithApi\WebApi\WebApi\bin\System.Net.Http.Formatting.dll
+D:\Projects\Denso\Sup Mgt\DensoSupplierMgtPrintingAppWithApi\WebApi\WebApi\bin\System.Web.Helpers.dll
+D:\Projects\Denso\Sup Mgt\DensoSupplierMgtPrintingAppWithApi\WebApi\WebApi\bin\System.Web.Http.dll
+D:\Projects\Denso\Sup Mgt\DensoSupplierMgtPrintingAppWithApi\WebApi\WebApi\bin\System.Web.Http.WebHost.dll
+D:\Projects\Denso\Sup Mgt\DensoSupplierMgtPrintingAppWithApi\WebApi\WebApi\bin\System.Web.Mvc.dll
+D:\Projects\Denso\Sup Mgt\DensoSupplierMgtPrintingAppWithApi\WebApi\WebApi\bin\System.Web.Optimization.dll
+D:\Projects\Denso\Sup Mgt\DensoSupplierMgtPrintingAppWithApi\WebApi\WebApi\bin\System.Web.Razor.dll
+D:\Projects\Denso\Sup Mgt\DensoSupplierMgtPrintingAppWithApi\WebApi\WebApi\bin\System.Web.WebPages.Deployment.dll
+D:\Projects\Denso\Sup Mgt\DensoSupplierMgtPrintingAppWithApi\WebApi\WebApi\bin\System.Web.WebPages.dll
+D:\Projects\Denso\Sup Mgt\DensoSupplierMgtPrintingAppWithApi\WebApi\WebApi\bin\System.Web.WebPages.Razor.dll
+D:\Projects\Denso\Sup Mgt\DensoSupplierMgtPrintingAppWithApi\WebApi\WebApi\bin\WebGrease.dll
+D:\Projects\Denso\Sup Mgt\DensoSupplierMgtPrintingAppWithApi\WebApi\WebApi\bin\EntityFramework.xml
+D:\Projects\Denso\Sup Mgt\DensoSupplierMgtPrintingAppWithApi\WebApi\WebApi\bin\EntityFramework.SqlServer.xml
+D:\Projects\Denso\Sup Mgt\DensoSupplierMgtPrintingAppWithApi\WebApi\WebApi\bin\Newtonsoft.Json.xml
+D:\Projects\Denso\Sup Mgt\DensoSupplierMgtPrintingAppWithApi\WebApi\WebApi\bin\System.Net.Http.Formatting.xml
+D:\Projects\Denso\Sup Mgt\DensoSupplierMgtPrintingAppWithApi\WebApi\WebApi\bin\System.Web.Http.xml
+D:\Projects\Denso\Sup Mgt\DensoSupplierMgtPrintingAppWithApi\WebApi\WebApi\bin\System.Web.Http.WebHost.xml
+D:\Projects\Denso\Sup Mgt\DensoSupplierMgtPrintingAppWithApi\WebApi\WebApi\bin\System.Web.Helpers.xml
+D:\Projects\Denso\Sup Mgt\DensoSupplierMgtPrintingAppWithApi\WebApi\WebApi\bin\System.Web.Mvc.xml
+D:\Projects\Denso\Sup Mgt\DensoSupplierMgtPrintingAppWithApi\WebApi\WebApi\bin\System.Web.Optimization.xml
+D:\Projects\Denso\Sup Mgt\DensoSupplierMgtPrintingAppWithApi\WebApi\WebApi\bin\System.Web.Razor.xml
+D:\Projects\Denso\Sup Mgt\DensoSupplierMgtPrintingAppWithApi\WebApi\WebApi\bin\System.Web.WebPages.xml
+D:\Projects\Denso\Sup Mgt\DensoSupplierMgtPrintingAppWithApi\WebApi\WebApi\bin\System.Web.WebPages.Deployment.xml
+D:\Projects\Denso\Sup Mgt\DensoSupplierMgtPrintingAppWithApi\WebApi\WebApi\bin\System.Web.WebPages.Razor.xml
+D:\Projects\Denso\Sup Mgt\DensoSupplierMgtPrintingAppWithApi\WebApi\WebApi\bin\Antlr3.Runtime.pdb
+D:\Projects\Denso\Sup Mgt\DensoSupplierMgtPrintingAppWithApi\WebApi\WebApi\obj\Debug\ResoluteWebApi.csproj.AssemblyReference.cache
+D:\Projects\Denso\Sup Mgt\DensoSupplierMgtPrintingAppWithApi\WebApi\WebApi\obj\Debug\ResoluteWebApi.csproj.CoreCompileInputs.cache
+D:\Projects\Denso\Sup Mgt\DensoSupplierMgtPrintingAppWithApi\WebApi\WebApi\obj\Debug\Resolute.58D8761E.Up2Date
+D:\Projects\Denso\Sup Mgt\DensoSupplierMgtPrintingAppWithApi\WebApi\WebApi\obj\Debug\WebApi.dll
+D:\Projects\Denso\Sup Mgt\DensoSupplierMgtPrintingAppWithApi\WebApi\WebApi\obj\Debug\WebApi.pdb
+D:\Live Projects\Denso Dtrace\DensoSupplierMgtPrintingAppWithApi\WebApi\WebApi\bin\WebApi.dll.config
+D:\Live Projects\Denso Dtrace\DensoSupplierMgtPrintingAppWithApi\WebApi\WebApi\bin\WebApi.dll
+D:\Live Projects\Denso Dtrace\DensoSupplierMgtPrintingAppWithApi\WebApi\WebApi\bin\WebApi.pdb
+D:\Live Projects\Denso Dtrace\DensoSupplierMgtPrintingAppWithApi\WebApi\WebApi\bin\Antlr3.Runtime.dll
+D:\Live Projects\Denso Dtrace\DensoSupplierMgtPrintingAppWithApi\WebApi\WebApi\bin\EntityFramework.dll
+D:\Live Projects\Denso Dtrace\DensoSupplierMgtPrintingAppWithApi\WebApi\WebApi\bin\EntityFramework.SqlServer.dll
+D:\Live Projects\Denso Dtrace\DensoSupplierMgtPrintingAppWithApi\WebApi\WebApi\bin\Microsoft.Web.Infrastructure.dll
+D:\Live Projects\Denso Dtrace\DensoSupplierMgtPrintingAppWithApi\WebApi\WebApi\bin\Newtonsoft.Json.dll
+D:\Live Projects\Denso Dtrace\DensoSupplierMgtPrintingAppWithApi\WebApi\WebApi\bin\SatoLib.dll
+D:\Live Projects\Denso Dtrace\DensoSupplierMgtPrintingAppWithApi\WebApi\WebApi\bin\System.Net.Http.Formatting.dll
+D:\Live Projects\Denso Dtrace\DensoSupplierMgtPrintingAppWithApi\WebApi\WebApi\bin\System.Web.Helpers.dll
+D:\Live Projects\Denso Dtrace\DensoSupplierMgtPrintingAppWithApi\WebApi\WebApi\bin\System.Web.Http.dll
+D:\Live Projects\Denso Dtrace\DensoSupplierMgtPrintingAppWithApi\WebApi\WebApi\bin\System.Web.Http.WebHost.dll
+D:\Live Projects\Denso Dtrace\DensoSupplierMgtPrintingAppWithApi\WebApi\WebApi\bin\System.Web.Mvc.dll
+D:\Live Projects\Denso Dtrace\DensoSupplierMgtPrintingAppWithApi\WebApi\WebApi\bin\System.Web.Optimization.dll
+D:\Live Projects\Denso Dtrace\DensoSupplierMgtPrintingAppWithApi\WebApi\WebApi\bin\System.Web.Razor.dll
+D:\Live Projects\Denso Dtrace\DensoSupplierMgtPrintingAppWithApi\WebApi\WebApi\bin\System.Web.WebPages.Deployment.dll
+D:\Live Projects\Denso Dtrace\DensoSupplierMgtPrintingAppWithApi\WebApi\WebApi\bin\System.Web.WebPages.dll
+D:\Live Projects\Denso Dtrace\DensoSupplierMgtPrintingAppWithApi\WebApi\WebApi\bin\System.Web.WebPages.Razor.dll
+D:\Live Projects\Denso Dtrace\DensoSupplierMgtPrintingAppWithApi\WebApi\WebApi\bin\WebGrease.dll
+D:\Live Projects\Denso Dtrace\DensoSupplierMgtPrintingAppWithApi\WebApi\WebApi\bin\EntityFramework.xml
+D:\Live Projects\Denso Dtrace\DensoSupplierMgtPrintingAppWithApi\WebApi\WebApi\bin\EntityFramework.SqlServer.xml
+D:\Live Projects\Denso Dtrace\DensoSupplierMgtPrintingAppWithApi\WebApi\WebApi\bin\Newtonsoft.Json.xml
+D:\Live Projects\Denso Dtrace\DensoSupplierMgtPrintingAppWithApi\WebApi\WebApi\bin\System.Net.Http.Formatting.xml
+D:\Live Projects\Denso Dtrace\DensoSupplierMgtPrintingAppWithApi\WebApi\WebApi\bin\System.Web.Http.xml
+D:\Live Projects\Denso Dtrace\DensoSupplierMgtPrintingAppWithApi\WebApi\WebApi\bin\System.Web.Http.WebHost.xml
+D:\Live Projects\Denso Dtrace\DensoSupplierMgtPrintingAppWithApi\WebApi\WebApi\bin\System.Web.Helpers.xml
+D:\Live Projects\Denso Dtrace\DensoSupplierMgtPrintingAppWithApi\WebApi\WebApi\bin\System.Web.Mvc.xml
+D:\Live Projects\Denso Dtrace\DensoSupplierMgtPrintingAppWithApi\WebApi\WebApi\bin\System.Web.Optimization.xml
+D:\Live Projects\Denso Dtrace\DensoSupplierMgtPrintingAppWithApi\WebApi\WebApi\bin\System.Web.Razor.xml
+D:\Live Projects\Denso Dtrace\DensoSupplierMgtPrintingAppWithApi\WebApi\WebApi\bin\System.Web.WebPages.xml
+D:\Live Projects\Denso Dtrace\DensoSupplierMgtPrintingAppWithApi\WebApi\WebApi\bin\System.Web.WebPages.Deployment.xml
+D:\Live Projects\Denso Dtrace\DensoSupplierMgtPrintingAppWithApi\WebApi\WebApi\bin\System.Web.WebPages.Razor.xml
+D:\Live Projects\Denso Dtrace\DensoSupplierMgtPrintingAppWithApi\WebApi\WebApi\bin\Antlr3.Runtime.pdb
+D:\Live Projects\Denso Dtrace\DensoSupplierMgtPrintingAppWithApi\WebApi\WebApi\obj\Debug\ResoluteWebApi.csproj.AssemblyReference.cache
+D:\Live Projects\Denso Dtrace\DensoSupplierMgtPrintingAppWithApi\WebApi\WebApi\obj\Debug\ResoluteWebApi.csproj.CoreCompileInputs.cache
+D:\Live Projects\Denso Dtrace\DensoSupplierMgtPrintingAppWithApi\WebApi\WebApi\obj\Debug\Resolute.58D8761E.Up2Date
+D:\Live Projects\Denso Dtrace\DensoSupplierMgtPrintingAppWithApi\WebApi\WebApi\obj\Debug\WebApi.dll
+D:\Live Projects\Denso Dtrace\DensoSupplierMgtPrintingAppWithApi\WebApi\WebApi\obj\Debug\WebApi.pdb
+D:\Project Back\DTrace\Dtrace Application\WebApi\WebApi\bin\WebApi.dll.config
+D:\Project Back\DTrace\Dtrace Application\WebApi\WebApi\bin\WebApi.dll
+D:\Project Back\DTrace\Dtrace Application\WebApi\WebApi\bin\WebApi.pdb
+D:\Project Back\DTrace\Dtrace Application\WebApi\WebApi\bin\Antlr3.Runtime.dll
+D:\Project Back\DTrace\Dtrace Application\WebApi\WebApi\bin\EntityFramework.dll
+D:\Project Back\DTrace\Dtrace Application\WebApi\WebApi\bin\EntityFramework.SqlServer.dll
+D:\Project Back\DTrace\Dtrace Application\WebApi\WebApi\bin\Microsoft.Web.Infrastructure.dll
+D:\Project Back\DTrace\Dtrace Application\WebApi\WebApi\bin\Newtonsoft.Json.dll
+D:\Project Back\DTrace\Dtrace Application\WebApi\WebApi\bin\SatoLib.dll
+D:\Project Back\DTrace\Dtrace Application\WebApi\WebApi\bin\System.Net.Http.Formatting.dll
+D:\Project Back\DTrace\Dtrace Application\WebApi\WebApi\bin\System.Web.Helpers.dll
+D:\Project Back\DTrace\Dtrace Application\WebApi\WebApi\bin\System.Web.Http.dll
+D:\Project Back\DTrace\Dtrace Application\WebApi\WebApi\bin\System.Web.Http.WebHost.dll
+D:\Project Back\DTrace\Dtrace Application\WebApi\WebApi\bin\System.Web.Mvc.dll
+D:\Project Back\DTrace\Dtrace Application\WebApi\WebApi\bin\System.Web.Optimization.dll
+D:\Project Back\DTrace\Dtrace Application\WebApi\WebApi\bin\System.Web.Razor.dll
+D:\Project Back\DTrace\Dtrace Application\WebApi\WebApi\bin\System.Web.WebPages.Deployment.dll
+D:\Project Back\DTrace\Dtrace Application\WebApi\WebApi\bin\System.Web.WebPages.dll
+D:\Project Back\DTrace\Dtrace Application\WebApi\WebApi\bin\System.Web.WebPages.Razor.dll
+D:\Project Back\DTrace\Dtrace Application\WebApi\WebApi\bin\WebGrease.dll
+D:\Project Back\DTrace\Dtrace Application\WebApi\WebApi\bin\EntityFramework.xml
+D:\Project Back\DTrace\Dtrace Application\WebApi\WebApi\bin\EntityFramework.SqlServer.xml
+D:\Project Back\DTrace\Dtrace Application\WebApi\WebApi\bin\Newtonsoft.Json.xml
+D:\Project Back\DTrace\Dtrace Application\WebApi\WebApi\bin\System.Net.Http.Formatting.xml
+D:\Project Back\DTrace\Dtrace Application\WebApi\WebApi\bin\System.Web.Http.xml
+D:\Project Back\DTrace\Dtrace Application\WebApi\WebApi\bin\System.Web.Http.WebHost.xml
+D:\Project Back\DTrace\Dtrace Application\WebApi\WebApi\bin\System.Web.Helpers.xml
+D:\Project Back\DTrace\Dtrace Application\WebApi\WebApi\bin\System.Web.Mvc.xml
+D:\Project Back\DTrace\Dtrace Application\WebApi\WebApi\bin\System.Web.Optimization.xml
+D:\Project Back\DTrace\Dtrace Application\WebApi\WebApi\bin\System.Web.Razor.xml
+D:\Project Back\DTrace\Dtrace Application\WebApi\WebApi\bin\System.Web.WebPages.xml
+D:\Project Back\DTrace\Dtrace Application\WebApi\WebApi\bin\System.Web.WebPages.Deployment.xml
+D:\Project Back\DTrace\Dtrace Application\WebApi\WebApi\bin\System.Web.WebPages.Razor.xml
+D:\Project Back\DTrace\Dtrace Application\WebApi\WebApi\bin\Antlr3.Runtime.pdb
+D:\Project Back\DTrace\Dtrace Application\WebApi\WebApi\obj\Debug\ResoluteWebApi.csproj.AssemblyReference.cache
+D:\Project Back\DTrace\Dtrace Application\WebApi\WebApi\obj\Debug\ResoluteWebApi.csproj.CoreCompileInputs.cache
+D:\Project Back\DTrace\Dtrace Application\WebApi\WebApi\obj\Debug\Resolute.58D8761E.Up2Date
+D:\Project Back\DTrace\Dtrace Application\WebApi\WebApi\obj\Debug\WebApi.dll
+D:\Project Back\DTrace\Dtrace Application\WebApi\WebApi\obj\Debug\WebApi.pdb
+C:\D-TRACE (do not delete)\Code Handover 16012025\Dtrace Application\Dtrace Application\WebApi\WebApi\bin\WebApi.dll.config
+C:\D-TRACE (do not delete)\Code Handover 16012025\Dtrace Application\Dtrace Application\WebApi\WebApi\bin\WebApi.dll
+C:\D-TRACE (do not delete)\Code Handover 16012025\Dtrace Application\Dtrace Application\WebApi\WebApi\bin\WebApi.pdb
+C:\D-TRACE (do not delete)\Code Handover 16012025\Dtrace Application\Dtrace Application\WebApi\WebApi\bin\Antlr3.Runtime.dll
+C:\D-TRACE (do not delete)\Code Handover 16012025\Dtrace Application\Dtrace Application\WebApi\WebApi\bin\EntityFramework.dll
+C:\D-TRACE (do not delete)\Code Handover 16012025\Dtrace Application\Dtrace Application\WebApi\WebApi\bin\EntityFramework.SqlServer.dll
+C:\D-TRACE (do not delete)\Code Handover 16012025\Dtrace Application\Dtrace Application\WebApi\WebApi\bin\Microsoft.Web.Infrastructure.dll
+C:\D-TRACE (do not delete)\Code Handover 16012025\Dtrace Application\Dtrace Application\WebApi\WebApi\bin\Newtonsoft.Json.dll
+C:\D-TRACE (do not delete)\Code Handover 16012025\Dtrace Application\Dtrace Application\WebApi\WebApi\bin\SatoLib.dll
+C:\D-TRACE (do not delete)\Code Handover 16012025\Dtrace Application\Dtrace Application\WebApi\WebApi\bin\System.Net.Http.Formatting.dll
+C:\D-TRACE (do not delete)\Code Handover 16012025\Dtrace Application\Dtrace Application\WebApi\WebApi\bin\System.Web.Helpers.dll
+C:\D-TRACE (do not delete)\Code Handover 16012025\Dtrace Application\Dtrace Application\WebApi\WebApi\bin\System.Web.Http.dll
+C:\D-TRACE (do not delete)\Code Handover 16012025\Dtrace Application\Dtrace Application\WebApi\WebApi\bin\System.Web.Http.WebHost.dll
+C:\D-TRACE (do not delete)\Code Handover 16012025\Dtrace Application\Dtrace Application\WebApi\WebApi\bin\System.Web.Mvc.dll
+C:\D-TRACE (do not delete)\Code Handover 16012025\Dtrace Application\Dtrace Application\WebApi\WebApi\bin\System.Web.Optimization.dll
+C:\D-TRACE (do not delete)\Code Handover 16012025\Dtrace Application\Dtrace Application\WebApi\WebApi\bin\System.Web.Razor.dll
+C:\D-TRACE (do not delete)\Code Handover 16012025\Dtrace Application\Dtrace Application\WebApi\WebApi\bin\System.Web.WebPages.Deployment.dll
+C:\D-TRACE (do not delete)\Code Handover 16012025\Dtrace Application\Dtrace Application\WebApi\WebApi\bin\System.Web.WebPages.dll
+C:\D-TRACE (do not delete)\Code Handover 16012025\Dtrace Application\Dtrace Application\WebApi\WebApi\bin\System.Web.WebPages.Razor.dll
+C:\D-TRACE (do not delete)\Code Handover 16012025\Dtrace Application\Dtrace Application\WebApi\WebApi\bin\WebGrease.dll
+C:\D-TRACE (do not delete)\Code Handover 16012025\Dtrace Application\Dtrace Application\WebApi\WebApi\bin\EntityFramework.xml
+C:\D-TRACE (do not delete)\Code Handover 16012025\Dtrace Application\Dtrace Application\WebApi\WebApi\bin\EntityFramework.SqlServer.xml
+C:\D-TRACE (do not delete)\Code Handover 16012025\Dtrace Application\Dtrace Application\WebApi\WebApi\bin\Newtonsoft.Json.xml
+C:\D-TRACE (do not delete)\Code Handover 16012025\Dtrace Application\Dtrace Application\WebApi\WebApi\bin\System.Net.Http.Formatting.xml
+C:\D-TRACE (do not delete)\Code Handover 16012025\Dtrace Application\Dtrace Application\WebApi\WebApi\bin\System.Web.Http.xml
+C:\D-TRACE (do not delete)\Code Handover 16012025\Dtrace Application\Dtrace Application\WebApi\WebApi\bin\System.Web.Http.WebHost.xml
+C:\D-TRACE (do not delete)\Code Handover 16012025\Dtrace Application\Dtrace Application\WebApi\WebApi\bin\System.Web.Helpers.xml
+C:\D-TRACE (do not delete)\Code Handover 16012025\Dtrace Application\Dtrace Application\WebApi\WebApi\bin\System.Web.Mvc.xml
+C:\D-TRACE (do not delete)\Code Handover 16012025\Dtrace Application\Dtrace Application\WebApi\WebApi\bin\System.Web.Optimization.xml
+C:\D-TRACE (do not delete)\Code Handover 16012025\Dtrace Application\Dtrace Application\WebApi\WebApi\bin\System.Web.Razor.xml
+C:\D-TRACE (do not delete)\Code Handover 16012025\Dtrace Application\Dtrace Application\WebApi\WebApi\bin\System.Web.WebPages.xml
+C:\D-TRACE (do not delete)\Code Handover 16012025\Dtrace Application\Dtrace Application\WebApi\WebApi\bin\System.Web.WebPages.Deployment.xml
+C:\D-TRACE (do not delete)\Code Handover 16012025\Dtrace Application\Dtrace Application\WebApi\WebApi\bin\System.Web.WebPages.Razor.xml
+C:\D-TRACE (do not delete)\Code Handover 16012025\Dtrace Application\Dtrace Application\WebApi\WebApi\bin\Antlr3.Runtime.pdb
+C:\D-TRACE (do not delete)\Code Handover 16012025\Dtrace Application\Dtrace Application\WebApi\WebApi\obj\Debug\ResoluteWebApi.csproj.AssemblyReference.cache
+C:\D-TRACE (do not delete)\Code Handover 16012025\Dtrace Application\Dtrace Application\WebApi\WebApi\obj\Debug\ResoluteWebApi.csproj.CoreCompileInputs.cache
+C:\D-TRACE (do not delete)\Code Handover 16012025\Dtrace Application\Dtrace Application\WebApi\WebApi\obj\Debug\ResoluteWebApi.csproj.CopyComplete
+C:\D-TRACE (do not delete)\Code Handover 16012025\Dtrace Application\Dtrace Application\WebApi\WebApi\obj\Debug\WebApi.dll
+C:\D-TRACE (do not delete)\Code Handover 16012025\Dtrace Application\Dtrace Application\WebApi\WebApi\obj\Debug\WebApi.pdb

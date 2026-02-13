@@ -1,0 +1,8 @@
+
+[Log Startup at 19:48:56]
+(Ver:-10.0.14358.1000)2018-12-23 19:48:56.901 (Info) BcilAppsInitialize  ::  Main - Initializing Application.......on 
+[Log Shutdown at 19:48:56]
+
+
+[Log Startup at 19:48:56]
+(Ver:-10.0.14358.1000)2018-12-23 19:48:56.943 (Data) WebApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null::Register   - AppInitialize

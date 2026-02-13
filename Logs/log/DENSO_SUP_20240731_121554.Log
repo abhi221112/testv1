@@ -1,0 +1,6 @@
+
+[Log Startup at 12:15:54]
+(Ver:-10.0.26013.1000)2024-07-31 12:15:54.962 (Error) ResoluteAPI  :: ROUTE  GETLOGIN :: Get()  - Value cannot be null.
+Parameter name: source
+(Ver:-10.0.26013.1000)2024-07-31 12:20:57.873 (Error) ResoluteAPI  :: ROUTE  GETLOGIN :: Get()  - Value cannot be null.
+Parameter name: source

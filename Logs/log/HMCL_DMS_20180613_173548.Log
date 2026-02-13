@@ -1,0 +1,4 @@
+
+[Log Startup at 17:35:48]
+(Ver:-10.0.14358.1000)2018-06-13 17:35:48.839 (Error) HMCL_DMS ::  ROUTE UPLOADRCVLOGFILE:: UPLOADRCVLOGFILE  - Index was outside the bounds of the array.
+(Ver:-10.0.14358.1000)2018-06-13 17:36:55.337 (Error) HMCL_DMS ::  ROUTE UPLOADRCVLOGFILE:: UPLOADRCVLOGFILE  - Cannot read from a closed TextReader.
